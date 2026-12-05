@@ -1,0 +1,33 @@
+case_id,endpoint,case_class,expected_status,expected_errors,config_rule_ids
+API-001,POST /v1/appointments,valid,201,,
+API-002,POST /v1/appointments,valid,201,,
+API-003,POST /v1/appointments,invalid,422,contact_email:type,D12
+API-004,POST /v1/appointments,valid,201,,
+API-005,POST /v1/appointments,invalid,422,end_time:rule:R01,D09
+API-006,POST /v1/appointments,invalid,422,start_time:type,D08
+API-007,POST /v1/appointments,invalid,422,vehicle.model_year:type,D03
+API-008,POST /v1/appointments,invalid,422,vehicle.make:required,D02
+API-009,POST /v1/appointments,invalid,422,notes:length,D07
+API-010,POST /v1/appointments,valid,201,,
+API-011,POST /v1/appointments,valid,201,,
+API-012,POST /v1/appointments,invalid,422,add_ons:array_size,D11
+API-013,POST /v1/appointments,valid,201,,
+API-014,POST /v1/appointments,invalid,422,service_code:enum,D05
+API-015,POST /v1/appointments,invalid,422,customer_ref:required,D01
+API-016,POST /v1/appointments,invalid,422,end_time:rule:R02,D10
+API-017,POST /v1/appointments,invalid,422,vehicle.model_year:range,D04
+API-018,POST /v1/appointments,invalid,422,vehicle.plate:pattern,D06
+API-019,POST /v1/appointments,valid,201,,
+API-020,POST /v1/appointments,valid,201,,
+BATCH-01#0,POST /v1/appointments:batch,valid,201,,
+BATCH-01#1,POST /v1/appointments:batch,invalid,422,vehicle.model_year:range,B02
+BATCH-01#2,POST /v1/appointments:batch,valid,201,,
+BATCH-01#3,POST /v1/appointments:batch,invalid,422,service_code:enum,B01
+BATCH-01#4,POST /v1/appointments:batch,valid,201,,
+BATCH-01#5,POST /v1/appointments:batch,invalid,422,end_time:rule:R01,B03
+BATCH-01#6,POST /v1/appointments:batch,valid,201,,
+BATCH-01#7,POST /v1/appointments:batch,valid,201,,
+RSP-001,response contract: AppointmentCreated,valid,conforms,,
+RSP-002,response contract: AppointmentCreated,invalid,violates,status:enum,R02
+RSP-003,response contract: AppointmentCreated,valid,conforms,,
+RSP-004,response contract: AppointmentCreated,invalid,violates,appointment_id:required,R01

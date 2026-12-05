@@ -1,0 +1,41 @@
+ledger_id,pack_id,config_rule_id,case_class,defect_id,entity,record_ref,record_position,field,original_value,injected_value,expected_check,notes
+L0001,P02_retail_orders_mixed_quality,A01,anomaly,VALUE_OUTLIER,order_items,8465cf58-b6c0-4053-b292-0982d6babcbf|1,141,quantity,1,20,outlier,valid value; line_total and the total_amount of orders row 8465cf58-b6c0-4053-b292-0982d6babcbf recalculated
+L0002,P02_retail_orders_mixed_quality,A01,anomaly,VALUE_OUTLIER,order_items,5c884be4-62ec-4b75-9bf3-fee9890405a7|3,134,quantity,1,19,outlier,valid value; line_total and the total_amount of orders row 5c884be4-62ec-4b75-9bf3-fee9890405a7 recalculated
+L0003,P02_retail_orders_mixed_quality,A01,anomaly,VALUE_OUTLIER,order_items,31f2acaa-4bb2-4765-be59-1d7a76460a6f|4,127,quantity,1,20,outlier,valid value; line_total and the total_amount of orders row 31f2acaa-4bb2-4765-be59-1d7a76460a6f recalculated
+L0004,P02_retail_orders_mixed_quality,A01,anomaly,VALUE_OUTLIER,order_items,12ad6d5e-618a-4a3b-a813-d700c00f395c|1,106,quantity,1,19,outlier,valid value; line_total and the total_amount of orders row 12ad6d5e-618a-4a3b-a813-d700c00f395c recalculated
+L0005,P02_retail_orders_mixed_quality,D05,bad,EXCESSIVE_LENGTH,products,KAM-0269,4,product_name,Vintage Lantern,Vintage Lantern Vintage Lantern Vintage Lantern Vintage Lantern Vintage Lan,length,"75 characters, max_length 60"
+L0006,P02_retail_orders_mixed_quality,D06,bad,OUT_OF_RANGE,products,QOL-6174,8,unit_price,80.14,1134.47,range,
+L0007,P02_retail_orders_mixed_quality,D01,bad,NULL_VALUE,customers,f8208944-886d-43a3-88fa-a956257f5bd6,17,full_name,Luca Chen,<null>,required,
+L0008,P02_retail_orders_mixed_quality,D02,bad,INVALID_TYPE,customers,18bd2a97-fca0-409f-a87f-1fd82a0fa715,6,email,theo.novak.6@example.test,theo.novak.6 at example.test,type,
+L0009,P02_retail_orders_mixed_quality,D03,bad,ILLEGAL_CHARACTERS,customers,fe4ac619-27f7-49d1-8641-4b7be2ebe265,9,full_name,Victor Fischer,Victor<>ischer,pattern,
+L0010,P02_retail_orders_mixed_quality,D04,bad,DUPLICATE_RECORD,customers,eace832d-7fac-459f-908e-fbb581288584,40,,,,duplicate_record,exact copy appended at end of entity
+L0011,P02_retail_orders_mixed_quality,D07,bad,BLANK_VALUE,loyalty_accounts,LOY-000002,2,tier,BRONZE,   ,required,
+L0012,P02_retail_orders_mixed_quality,D08,bad,OUT_OF_RANGE,loyalty_accounts,LOY-000010,10,points_balance,228373,303893,range,
+L0013,P02_retail_orders_mixed_quality,D09,bad,BROKEN_FOREIGN_KEY,orders,8d20ee02-a408-4561-8b9f-90bc28ea0448,59,customer_id,91606686-dfa2-420f-ab93-449201a98afb,a395f376-399b-4e23-953e-0aae0e0e182f,referential_integrity,no customers has this key (REL3)
+L0014,P02_retail_orders_mixed_quality,D09,bad,BROKEN_FOREIGN_KEY,orders,70b3517d-47cb-47c4-ba2a-047c1d876b2c,11,customer_id,efe4dccb-9b05-4bf1-b5d3-2229f1aecda5,7984929c-c012-4c98-886e-0227b711b77b,referential_integrity,no customers has this key (REL3)
+L0015,P02_retail_orders_mixed_quality,D10,bad,ORPHAN_RECORD,customers,5c7f4853-d8b8-499b-8251-9d65d160d93c,,,,,none,parent row removed from output; 3 orders row(s) orphaned
+L0016,P02_retail_orders_mixed_quality,D10,bad,ORPHAN_RECORD,orders,f191cf95-d612-4316-9ac5-a0fbeb68ad1b,18,customer_id,5c7f4853-d8b8-499b-8251-9d65d160d93c,5c7f4853-d8b8-499b-8251-9d65d160d93c,referential_integrity,unchanged row whose parent was removed
+L0017,P02_retail_orders_mixed_quality,D10,bad,ORPHAN_RECORD,orders,5c884be4-62ec-4b75-9bf3-fee9890405a7,54,customer_id,5c7f4853-d8b8-499b-8251-9d65d160d93c,5c7f4853-d8b8-499b-8251-9d65d160d93c,referential_integrity,unchanged row whose parent was removed
+L0018,P02_retail_orders_mixed_quality,D10,bad,ORPHAN_RECORD,orders,129a8211-f3bd-47f9-aa78-e556735ec23a,55,customer_id,5c7f4853-d8b8-499b-8251-9d65d160d93c,5c7f4853-d8b8-499b-8251-9d65d160d93c,referential_integrity,unchanged row whose parent was removed
+L0019,P02_retail_orders_mixed_quality,D11,bad,MALFORMED_DATE,orders,8706eb0e-06a6-4f72-a19e-ebc32f34c20b,51,order_date,2026-06-18,2026-13-05,type,
+L0020,P02_retail_orders_mixed_quality,D12,bad,INVALID_ENUM,orders,8e541f15-6b27-4d94-ae91-7202f4e8e40b,38,status,CANCELLED,ON_HOLD,enum,
+L0021,P02_retail_orders_mixed_quality,D13,bad,INCONSISTENT_FIELD_COMBINATION,orders,ad5b2577-02c7-409e-93dc-c0628deaa407,53,total_amount,388.88,389.88,rule:R02,total_amount equals the sum of the order's line_total values.
+L0022,P02_retail_orders_mixed_quality,D14,bad,INCONSISTENT_FIELD_COMBINATION,orders,bdcd1221-ef1f-46c2-aa87-5fa8d4b33e20,73,shipped_date,<null>,2026-11-02,rule:R03,"shipped_date is required when status is SHIPPED or DELIVERED, and empty otherwise."
+L0023,P02_retail_orders_mixed_quality,D15,bad,INCONSISTENT_FIELD_COMBINATION,orders,95c19176-3414-4df7-aa6d-2ef59ca4ef85,33,shipped_date,2026-11-03,2026-07-14,rule:R04,shipped_date is on or after order_date.
+L0024,P02_retail_orders_mixed_quality,D16,bad,INVALID_TYPE,order_items,f4710a2f-f58f-4ad1-a24a-ca7ceeb26f02|1,1,quantity,1,7a,type,
+L0025,P02_retail_orders_mixed_quality,D16,bad,INVALID_TYPE,order_items,7797bdc7-d8a4-4632-a01b-e0fe03bfa5b2|4,50,quantity,1,3.5,type,
+L0026,P02_retail_orders_mixed_quality,D17,bad,OUT_OF_RANGE,order_items,c473b99f-2121-4604-9270-98fb964fffa3|4,90,quantity,2,23,range,
+L0027,P02_retail_orders_mixed_quality,D17,bad,OUT_OF_RANGE,order_items,1851fb04-7fb5-4449-ac3d-52ab19051af3|1,191,quantity,1,-2,range,
+L0028,P02_retail_orders_mixed_quality,D17,bad,OUT_OF_RANGE,order_items,61789666-0af4-477b-a812-a13de1c8fe4e|2,204,quantity,1,24,range,
+L0029,P02_retail_orders_mixed_quality,D17,bad,OUT_OF_RANGE,order_items,70b3517d-47cb-47c4-ba2a-047c1d876b2c|2,27,quantity,2,-1,range,
+L0030,P02_retail_orders_mixed_quality,D18,bad,INCONSISTENT_FIELD_COMBINATION,order_items,5e3c776c-b392-4b74-bf90-cf6a8dd7ead8|1,206,line_total,20.78,20.79,rule:R01,line_total equals quantity x unit_price.
+L0031,P02_retail_orders_mixed_quality,D18,bad,INCONSISTENT_FIELD_COMBINATION,order_items,d7c2f3c5-e10f-4eda-88a1-146fd8525d63|3,85,line_total,148.41,148.42,rule:R01,line_total equals quantity x unit_price.
+L0032,P02_retail_orders_mixed_quality,D18,bad,INCONSISTENT_FIELD_COMBINATION,order_items,8465cf58-b6c0-4053-b292-0982d6babcbf|2,142,line_total,148.41,148.42,rule:R01,line_total equals quantity x unit_price.
+L0033,P02_retail_orders_mixed_quality,D18,bad,INCONSISTENT_FIELD_COMBINATION,order_items,1851fb04-7fb5-4449-ac3d-52ab19051af3|3,193,line_total,10.38,10.39,rule:R01,line_total equals quantity x unit_price.
+L0034,P02_retail_orders_mixed_quality,D18,bad,INCONSISTENT_FIELD_COMBINATION,order_items,0cb8a94c-19ec-48d3-824c-fb1868a4b454|3,102,line_total,73.07,73.08,rule:R01,line_total equals quantity x unit_price.
+L0035,P02_retail_orders_mixed_quality,D19,bad,DUPLICATE_KEY,order_items,bec2e1c3-cef6-404a-aa1e-d8f83ae63202|1,214,,,,primary_key_unique,"same key as an earlier row, quantity 1 -> 4; appended at end of entity"
+L0036,P02_retail_orders_mixed_quality,D19,bad,DUPLICATE_KEY,order_items,9478558e-930b-45a3-884d-ec5b80939097|2,215,,,,primary_key_unique,"same key as an earlier row, line_total 80.94 -> 298.68; appended at end of entity"
+L0037,P02_retail_orders_mixed_quality,D19,bad,DUPLICATE_KEY,order_items,f76ce6b1-2bdf-48ef-bb8b-ee8946f841c7|4,216,,,,primary_key_unique,"same key as an earlier row, line_total 73.07 -> 15694.34; appended at end of entity"
+L0038,P02_retail_orders_mixed_quality,D20,bad,BROKEN_FOREIGN_KEY,order_items,61b93b03-0946-472a-84a0-90e58e2c7a1b|3,167,sku,LQN-9293,JAJ-1881,referential_integrity,no products has this key (REL5)
+L0039,P02_retail_orders_mixed_quality,D20,bad,BROKEN_FOREIGN_KEY,order_items,d433e4e7-d406-4d17-98fe-731e3e8f8a95|1,107,sku,QKE-8964,PPN-3415,referential_integrity,no products has this key (REL5)
+L0040,P02_retail_orders_mixed_quality,D20,bad,BROKEN_FOREIGN_KEY,order_items,b5ac140c-aaad-4f8a-895f-686c9a61e6b4|1,78,sku,ECC-8485,DML-6943,referential_integrity,no products has this key (REL5)

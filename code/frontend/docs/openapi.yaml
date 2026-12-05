@@ -1,0 +1,210 @@
+openapi: 3.0.3
+info:
+  title: SynthForge Generation API
+  version: 1.0.0
+  description: Endpoints the SynthForge frontend calls. See API.md for field-level notes.
+servers:
+  - url: /api/v1
+paths:
+  /generation-jobs:
+    post:
+      summary: Submit schema, generation configuration and profile in one request
+      operationId: createGenerationJob
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/GenerationRequest' }
+      responses:
+        '202':
+          description: Job accepted
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Job' }
+        '400': { description: Invalid request, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '422': { description: Unprocessable configuration, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+  /generation-jobs/{job_id}:
+    get:
+      summary: Job status, and results when completed
+      operationId: getGenerationJob
+      parameters: [ { name: job_id, in: path, required: true, schema: { type: string } } ]
+      responses:
+        '200': { description: Job, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+        '404': { description: Unknown job }
+  /generation-jobs/{job_id}/artifacts/{artifact_id}:
+    get:
+      summary: Download one artifact
+      operationId: getArtifact
+      parameters:
+        - { name: job_id, in: path, required: true, schema: { type: string } }
+        - { name: artifact_id, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: File bytes, content: { application/octet-stream: { schema: { type: string, format: binary } } } }
+  /generation-jobs/{job_id}/bundle:
+    get:
+      summary: Download all artifacts as a zip
+      operationId: getBundle
+      parameters: [ { name: job_id, in: path, required: true, schema: { type: string } } ]
+      responses:
+        '200': { description: Zip, content: { application/zip: { schema: { type: string, format: binary } } } }
+components:
+  schemas:
+    GenerationRequest:
+      type: object
+      required: [request_id, project, schema, generation_config, profile]
+      properties:
+        request_id: { type: string }
+        submitted_at: { type: string, format: date-time }
+        client: { type: object, properties: { app: { type: string }, version: { type: string } } }
+        project:
+          type: object
+          properties: { id: { type: string }, name: { type: string }, description: { type: string }, use_case: { type: string, enum: [relational_etl, api_testing, data_pipeline, web_app] } }
+        schema:
+          type: object
+          required: [source, canonical]
+          properties:
+            source: { type: string, enum: [import, sample, manual] }
+            source_format: { type: string, enum: [json_schema, openapi, sql, csv_dict, canonical, sample, manual] }
+            source_files:
+              type: array
+              items:
+                type: object
+                properties: { role: { type: string, enum: [schema, data_template, data_dictionary] }, filename: { type: string }, content: { type: string } }
+            canonical: { $ref: '#/components/schemas/CanonicalSchema' }
+        generation_config: { $ref: '#/components/schemas/GenerationConfig' }
+        profile: { $ref: '#/components/schemas/Profile' }
+    CanonicalSchema:
+      type: object
+      properties:
+        canonical_version: { type: string }
+        name: { type: string }
+        source_format: { type: string }
+        entities:
+          type: array
+          items:
+            type: object
+            properties:
+              name: { type: string }
+              description: { type: string }
+              fields:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    name: { type: string }
+                    type: { type: string, enum: [string, integer, decimal, boolean, date, datetime, enum, uuid] }
+                    semantic: { type: string }
+                    required: { type: boolean }
+                    nullable: { type: boolean }
+                    unique: { type: boolean }
+                    pk: { type: boolean }
+                    min: { type: number, nullable: true }
+                    max: { type: number, nullable: true }
+                    minLength: { type: integer, nullable: true }
+                    maxLength: { type: integer, nullable: true }
+                    pattern: { type: string, nullable: true }
+                    genPattern: { type: string, nullable: true }
+                    enum: { type: array, items: { type: string } }
+                    default: { nullable: true }
+                    description: { type: string }
+        relationships:
+          type: array
+          items:
+            type: object
+            properties: { parent: { type: string }, parentField: { type: string }, child: { type: string }, childField: { type: string }, cardinality: { type: string, enum: ['1:1', '1:N'] }, optional: { type: boolean }, via: { type: string } }
+        rules:
+          type: array
+          items:
+            type: object
+            description: derived/aggregate use target+expression; condition uses when/then; cross_field uses left/op/right; custom uses expression
+            properties:
+              type: { type: string, enum: [derived, aggregate, condition, cross_field, custom] }
+              entity: { type: string }
+              target: { type: string }
+              expression: { type: string }
+              when: { type: object, properties: { field: { type: string }, op: { type: string }, value: { type: string } } }
+              then: { type: object, properties: { field: { type: string }, op: { type: string }, value: { type: string } } }
+              left: { type: string }
+              op: { type: string }
+              right: { type: string }
+              description: { type: string }
+              enabled: { type: boolean }
+        warnings: { type: array, items: { type: object } }
+        unsupported: { type: array, items: { type: object } }
+    GenerationConfig:
+      type: object
+      properties:
+        config_version: { type: string }
+        project: { type: object }
+        schema_ref: { type: object, properties: { name: { type: string }, source_format: { type: string }, canonical_version: { type: string }, fingerprint: { type: string } } }
+        random_seed: { type: integer }
+        locale: { type: string }
+        date_range: { type: object, properties: { start: { type: string, format: date }, end: { type: string, format: date } } }
+        seasonality: { type: string, enum: [none, weekday, month_end, q4] }
+        output_formats: { type: array, items: { type: string, enum: [csv, json, jsonl] } }
+        total_records: { type: integer }
+        entities:
+          type: array
+          items:
+            type: object
+            properties: { entity: { type: string }, volume_mode: { type: string, enum: [fixed, ratio] }, count: { type: integer }, parent_entity: { type: string }, records_per_parent: { type: number }, resolved_count: { type: integer } }
+        distributions:
+          type: array
+          items:
+            type: object
+            properties: { entity: { type: string }, field: { type: string }, distribution: { type: string, enum: [auto, uniform, normal, weighted, skewed, sequential, constant, pattern, relationship] }, params: { type: object } }
+    Profile:
+      type: object
+      properties:
+        profile_version: { type: string }
+        pack_id: { type: string }
+        profile: { type: string }
+        profile_name: { type: string }
+        random_seed: { type: integer }
+        quality_mix: { type: object, properties: { valid_pct: { type: number }, invalid_pct: { type: number }, anomalous_pct: { type: number } } }
+        rules:
+          type: array
+          items:
+            type: object
+            properties:
+              config_rule_id: { type: string }
+              defect_id: { type: string }
+              defect_name: { type: string }
+              case_class: { type: string, enum: [invalid, anomalous, boundary] }
+              category: { type: string }
+              enabled: { type: boolean }
+              target: { type: object, properties: { entity: { type: string }, field: { type: string } } }
+              targeting: { type: object, properties: { mode: { type: string, enum: [count, percentage] }, value: { type: number }, resolved_count: { type: integer } } }
+              selection: { type: object, properties: { strategy: { type: string, enum: [random, first, last, conditional] }, condition: { type: object, nullable: true } } }
+              params: { type: object }
+              expected_check: { type: string }
+              allow_overlap: { type: boolean }
+              preserve_constraints: { type: boolean }
+    Job:
+      type: object
+      required: [job_id, status]
+      properties:
+        job_id: { type: string }
+        status: { type: string, enum: [queued, running, completed, failed] }
+        progress: { type: number, minimum: 0, maximum: 1 }
+        stage: { type: string }
+        error: { type: string }
+        summary:
+          type: object
+          properties: { records_generated: { type: integer }, entities_generated: { type: integer }, duration_ms: { type: integer }, schema_validation_status: { type: string }, defects_injected: { type: integer }, defects_detected: { type: integer } }
+        quality_report:
+          type: object
+          properties:
+            generated_by: { type: string }
+            rows_checked: { type: integer }
+            created_at: { type: string, format: date-time }
+            sections: { type: array, items: { type: object, properties: { key: { type: string }, title: { type: string }, status: { type: string, enum: [pass, warn, fail, info] }, detail: { type: string } } } }
+        artifacts:
+          type: array
+          items:
+            type: object
+            properties: { artifact_id: { type: string }, name: { type: string }, label: { type: string }, type: { type: string }, size_bytes: { type: integer }, url: { type: string } }
+        bundle_url: { type: string }
+    Error:
+      type: object
+      properties: { message: { type: string }, details: { type: object } }

@@ -1,0 +1,19 @@
+# Stage 1: schema converters
+pydantic==2.13.5
+sqlglot==30.37.0
+PyYAML==6.0.3
+
+# Stage 3: output engines (Parquet, Excel)
+# The organisers' Parquet files were written by pyarrow 26.0.1, which needs Python 3.11+.
+pyarrow==26.0.1; python_version >= "3.11"
+pyarrow==25.0.1; python_version < "3.11"
+openpyxl==3.1.5
+
+# Web app backend (python -m synthforge serve)
+fastapi==0.162.5
+python-multipart==0.0.20
+uvicorn==0.54.0
+
+# Tests (the organisers run them inside the Docker image, offline)
+pytest==9.1.1
+httpx==0.28.1

@@ -1,0 +1,7 @@
+supplier_id,supplier_name,country_code,website
+SUP-001,Northwind Partners,DE,https://northwind-partners.example.com
+SUP-002,Meadow Works,GB,https://meadow-works.example.com
+SUP-003,Brightpath Trading,DE,https://brightpath-trading.example.com
+SUP-004,Silverline Supply,US,https://silverline-supply.example.com
+SUP-005,Nimbus Systems,IN,
+SUP-006,Nimbus Trading,DE,

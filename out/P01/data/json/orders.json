@@ -1,0 +1,722 @@
+[
+  {
+    "order_id": "f4710a2f-f58f-4ad1-a24a-ca7ceeb26f02",
+    "customer_id": "f8208944-886d-43a3-88fa-a956257f5bd6",
+    "order_date": "2026-10-05",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 19.17
+  },
+  {
+    "order_id": "7bbad983-73f9-4272-825f-f7eb8339c887",
+    "customer_id": "91606686-dfa2-420f-ab93-449201a98afb",
+    "order_date": "2026-10-30",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "EUR",
+    "total_amount": 165.36
+  },
+  {
+    "order_id": "a1bad2a1-53e1-493b-b469-fd286de61f52",
+    "customer_id": "391f1511-a9f0-4dd2-b2ea-0da837352af4",
+    "order_date": "2026-06-13",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "GBP",
+    "total_amount": 113.37
+  },
+  {
+    "order_id": "e4c028c2-8ec4-4430-aad7-e792dc3abc72",
+    "customer_id": "e81acb3d-7095-4351-ab20-a840bb9aba3f",
+    "order_date": "2026-08-23",
+    "status": "DELIVERED",
+    "shipped_date": "2026-08-28",
+    "currency": "EUR",
+    "total_amount": 446.28
+  },
+  {
+    "order_id": "aa6ed3de-e0a2-436c-8171-08b2c9877c33",
+    "customer_id": "fe4ac619-27f7-49d1-8641-4b7be2ebe265",
+    "order_date": "2026-07-31",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "GBP",
+    "total_amount": 460.09
+  },
+  {
+    "order_id": "ddf2d31f-46f3-40cc-93a6-b05649ff9b7e",
+    "customer_id": "53c58d9b-24a6-4559-81b2-1398e644c157",
+    "order_date": "2026-09-20",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-22",
+    "currency": "EUR",
+    "total_amount": 447.12
+  },
+  {
+    "order_id": "119f218a-14e4-4df3-9c28-f38c5606a2be",
+    "customer_id": "aed36f45-ef6e-4f68-bf3f-eed57bea0ed8",
+    "order_date": "2026-11-14",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 381.82
+  },
+  {
+    "order_id": "a0c3d611-9a32-4f70-8e23-593d753bac01",
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "order_date": "2026-06-15",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 370.03
+  },
+  {
+    "order_id": "9478558e-930b-45a3-884d-ec5b80939097",
+    "customer_id": "e2993b3b-8dde-434b-a805-fe69664d398e",
+    "order_date": "2026-08-15",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 357.92
+  },
+  {
+    "order_id": "be57bd97-83c9-4729-adcc-5263aa8daea2",
+    "customer_id": "4c227b03-67fa-4efa-b214-02a46ede1564",
+    "order_date": "2026-08-07",
+    "status": "DELIVERED",
+    "shipped_date": "2026-08-21",
+    "currency": "USD",
+    "total_amount": 295.46
+  },
+  {
+    "order_id": "70b3517d-47cb-47c4-ba2a-047c1d876b2c",
+    "customer_id": "efe4dccb-9b05-4bf1-b5d3-2229f1aecda5",
+    "order_date": "2026-08-09",
+    "status": "DELIVERED",
+    "shipped_date": "2026-08-13",
+    "currency": "GBP",
+    "total_amount": 598.74
+  },
+  {
+    "order_id": "03613ea4-549e-4c84-947a-abbfe57b6202",
+    "customer_id": "91606686-dfa2-420f-ab93-449201a98afb",
+    "order_date": "2026-06-02",
+    "status": "DELIVERED",
+    "shipped_date": "2026-07-10",
+    "currency": "USD",
+    "total_amount": 343.22
+  },
+  {
+    "order_id": "a12839ef-3d46-422b-b793-bebdac300240",
+    "customer_id": "2261a592-75fe-43ab-8870-5e3c0f1caa66",
+    "order_date": "2026-07-14",
+    "status": "DELIVERED",
+    "shipped_date": "2026-07-27",
+    "currency": "USD",
+    "total_amount": 89.56
+  },
+  {
+    "order_id": "2a338c08-1c17-4134-9825-0dbe15de0021",
+    "customer_id": "6e48fa8e-9297-4ded-b730-7cbaa31a01ee",
+    "order_date": "2026-08-07",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-23",
+    "currency": "GBP",
+    "total_amount": 64.44
+  },
+  {
+    "order_id": "d80c0f43-96c5-4f5f-815a-c930a712e7bb",
+    "customer_id": "18bd2a97-fca0-409f-a87f-1fd82a0fa715",
+    "order_date": "2026-11-10",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-19",
+    "currency": "USD",
+    "total_amount": 283.79
+  },
+  {
+    "order_id": "b35c40ab-a1fc-43f6-9aa4-8a1fd8b31667",
+    "customer_id": "e81acb3d-7095-4351-ab20-a840bb9aba3f",
+    "order_date": "2026-08-23",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 238.14
+  },
+  {
+    "order_id": "e9cd9c10-2a75-4140-823a-54264736113f",
+    "customer_id": "1686e1a4-e3c7-414a-a1d6-7f5d46da3849",
+    "order_date": "2026-07-08",
+    "status": "SHIPPED",
+    "shipped_date": "2026-07-22",
+    "currency": "EUR",
+    "total_amount": 75.58
+  },
+  {
+    "order_id": "f191cf95-d612-4316-9ac5-a0fbeb68ad1b",
+    "customer_id": "5c7f4853-d8b8-499b-8251-9d65d160d93c",
+    "order_date": "2026-06-20",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-08",
+    "currency": "USD",
+    "total_amount": 439.43
+  },
+  {
+    "order_id": "7797bdc7-d8a4-4632-a01b-e0fe03bfa5b2",
+    "customer_id": "53c58d9b-24a6-4559-81b2-1398e644c157",
+    "order_date": "2026-06-27",
+    "status": "SHIPPED",
+    "shipped_date": "2026-07-01",
+    "currency": "USD",
+    "total_amount": 520.0
+  },
+  {
+    "order_id": "9c7ac576-a97e-434a-be58-e842cd6d43dd",
+    "customer_id": "53c58d9b-24a6-4559-81b2-1398e644c157",
+    "order_date": "2026-06-06",
+    "status": "DELIVERED",
+    "shipped_date": "2026-06-08",
+    "currency": "USD",
+    "total_amount": 494.85
+  },
+  {
+    "order_id": "43af6d39-2db6-4b16-8563-5b39c60681fb",
+    "customer_id": "011212dd-3016-49eb-a17e-e46fac521c3b",
+    "order_date": "2026-10-18",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-29",
+    "currency": "GBP",
+    "total_amount": 31.5
+  },
+  {
+    "order_id": "878770d7-f09c-4d76-80ee-b1c4a2812fff",
+    "customer_id": "989326fe-e5df-4b5f-9726-f4551f4092c7",
+    "order_date": "2026-07-21",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-09",
+    "currency": "USD",
+    "total_amount": 285.11
+  },
+  {
+    "order_id": "f76ce6b1-2bdf-48ef-bb8b-ee8946f841c7",
+    "customer_id": "73acacb1-1982-44ab-bd41-d5493203663c",
+    "order_date": "2026-09-12",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 401.88
+  },
+  {
+    "order_id": "a3b7b3c7-dc2a-4b37-8c47-c7dde33ce6d4",
+    "customer_id": "040b5810-9692-4638-903a-e58544847044",
+    "order_date": "2026-07-01",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "EUR",
+    "total_amount": 113.96
+  },
+  {
+    "order_id": "1d784e03-2d29-417b-8869-9f456747f6ea",
+    "customer_id": "93ec5778-7255-4332-b5ba-830b56af9958",
+    "order_date": "2026-06-03",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-27",
+    "currency": "USD",
+    "total_amount": 113.96
+  },
+  {
+    "order_id": "29bfc99b-1398-4807-8704-b4628430c596",
+    "customer_id": "da4a7579-0e82-4736-a33a-ec589b4774c9",
+    "order_date": "2026-09-30",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-10",
+    "currency": "USD",
+    "total_amount": 232.32
+  },
+  {
+    "order_id": "8c167a32-4997-42e4-965d-29af0c3c9fdc",
+    "customer_id": "6e48fa8e-9297-4ded-b730-7cbaa31a01ee",
+    "order_date": "2026-08-02",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-17",
+    "currency": "USD",
+    "total_amount": 10.39
+  },
+  {
+    "order_id": "00e2176a-e27f-4893-b740-197c7e972897",
+    "customer_id": "73acacb1-1982-44ab-bd41-d5493203663c",
+    "order_date": "2026-09-10",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 113.96
+  },
+  {
+    "order_id": "7cd86087-a175-400a-ae83-9b722a72127e",
+    "customer_id": "09fdd5c8-7f01-40d3-9dc4-5c85937f4594",
+    "order_date": "2026-06-11",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-23",
+    "currency": "USD",
+    "total_amount": 314.93
+  },
+  {
+    "order_id": "7e5b4333-23c3-46a3-bc6d-3903afd4f594",
+    "customer_id": "e56278d0-70a0-4ba4-9826-d47e7a5391a8",
+    "order_date": "2026-06-10",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 347.39
+  },
+  {
+    "order_id": "3d75790e-8c03-4b4d-841f-e5846282b288",
+    "customer_id": "18bd2a97-fca0-409f-a87f-1fd82a0fa715",
+    "order_date": "2026-08-29",
+    "status": "DELIVERED",
+    "shipped_date": "2026-09-03",
+    "currency": "EUR",
+    "total_amount": 211.17
+  },
+  {
+    "order_id": "b5ac140c-aaad-4f8a-895f-686c9a61e6b4",
+    "customer_id": "391f1511-a9f0-4dd2-b2ea-0da837352af4",
+    "order_date": "2026-08-11",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "EUR",
+    "total_amount": 223.24
+  },
+  {
+    "order_id": "95c19176-3414-4df7-aa6d-2ef59ca4ef85",
+    "customer_id": "4c227b03-67fa-4efa-b214-02a46ede1564",
+    "order_date": "2026-07-19",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-03",
+    "currency": "GBP",
+    "total_amount": 56.98
+  },
+  {
+    "order_id": "7f7092be-a425-41dc-82a5-1e4c8c9a0e69",
+    "customer_id": "b67fd2bd-cda5-4244-b0a3-1e88447cfab5",
+    "order_date": "2026-06-29",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 98.94
+  },
+  {
+    "order_id": "d7c2f3c5-e10f-4eda-88a1-146fd8525d63",
+    "customer_id": "53c58d9b-24a6-4559-81b2-1398e644c157",
+    "order_date": "2026-08-23",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 481.1
+  },
+  {
+    "order_id": "c473b99f-2121-4604-9270-98fb964fffa3",
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "order_date": "2026-08-26",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "GBP",
+    "total_amount": 628.93
+  },
+  {
+    "order_id": "77daac49-3881-4f7e-ae99-13cbec30bcb8",
+    "customer_id": "09fdd5c8-7f01-40d3-9dc4-5c85937f4594",
+    "order_date": "2026-07-12",
+    "status": "DELIVERED",
+    "shipped_date": "2026-09-22",
+    "currency": "USD",
+    "total_amount": 221.44
+  },
+  {
+    "order_id": "8e541f15-6b27-4d94-ae91-7202f4e8e40b",
+    "customer_id": "989326fe-e5df-4b5f-9726-f4551f4092c7",
+    "order_date": "2026-10-16",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 121.41
+  },
+  {
+    "order_id": "3d06225a-0bc0-4135-a0c1-1ec751254726",
+    "customer_id": "0c75ac5a-3c4f-4cb0-ae30-d4c8a90f60e6",
+    "order_date": "2026-11-20",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-02",
+    "currency": "USD",
+    "total_amount": 357.9
+  },
+  {
+    "order_id": "0cb8a94c-19ec-48d3-824c-fb1868a4b454",
+    "customer_id": "aed36f45-ef6e-4f68-bf3f-eed57bea0ed8",
+    "order_date": "2026-11-19",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-24",
+    "currency": "GBP",
+    "total_amount": 242.45
+  },
+  {
+    "order_id": "55160636-9c88-4a11-b483-dc19cd631fb5",
+    "customer_id": "fe4ac619-27f7-49d1-8641-4b7be2ebe265",
+    "order_date": "2026-10-11",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-20",
+    "currency": "USD",
+    "total_amount": 171.45
+  },
+  {
+    "order_id": "12ad6d5e-618a-4a3b-a813-d700c00f395c",
+    "customer_id": "aed36f45-ef6e-4f68-bf3f-eed57bea0ed8",
+    "order_date": "2026-10-22",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 80.14
+  },
+  {
+    "order_id": "d433e4e7-d406-4d17-98fe-731e3e8f8a95",
+    "customer_id": "09fdd5c8-7f01-40d3-9dc4-5c85937f4594",
+    "order_date": "2026-07-11",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-22",
+    "currency": "USD",
+    "total_amount": 41.64
+  },
+  {
+    "order_id": "9b4715fc-7a97-42c4-8090-9b3aab026286",
+    "customer_id": "346b0634-85c1-42e9-8b97-219a00330b5e",
+    "order_date": "2026-09-04",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 10.38
+  },
+  {
+    "order_id": "797c664a-ec2c-428b-855c-001c9670ab22",
+    "customer_id": "53c58d9b-24a6-4559-81b2-1398e644c157",
+    "order_date": "2026-07-27",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-28",
+    "currency": "USD",
+    "total_amount": 168.22
+  },
+  {
+    "order_id": "a9b90bde-3838-4df0-ab2f-811a561c4376",
+    "customer_id": "4c227b03-67fa-4efa-b214-02a46ede1564",
+    "order_date": "2026-11-19",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-27",
+    "currency": "USD",
+    "total_amount": 75.58
+  },
+  {
+    "order_id": "65902a30-972a-4ebb-9315-ea3a85a4b20f",
+    "customer_id": "f8208944-886d-43a3-88fa-a956257f5bd6",
+    "order_date": "2026-07-02",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 200.23
+  },
+  {
+    "order_id": "cc1c009e-643f-4a31-a22c-f9f90a1795d1",
+    "customer_id": "e2993b3b-8dde-434b-a805-fe69664d398e",
+    "order_date": "2026-08-06",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 492.42
+  },
+  {
+    "order_id": "3bd82f10-6e43-4b8e-9e79-2c2ec59472d0",
+    "customer_id": "d8092de6-45d7-4422-ad91-05f28e6d317b",
+    "order_date": "2026-07-31",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 420.45
+  },
+  {
+    "order_id": "49db567b-97ba-4ddf-936d-d96362a2da45",
+    "customer_id": "1686e1a4-e3c7-414a-a1d6-7f5d46da3849",
+    "order_date": "2026-11-11",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 116.16
+  },
+  {
+    "order_id": "8706eb0e-06a6-4f72-a19e-ebc32f34c20b",
+    "customer_id": "b67fd2bd-cda5-4244-b0a3-1e88447cfab5",
+    "order_date": "2026-06-18",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 60.61
+  },
+  {
+    "order_id": "31f2acaa-4bb2-4765-be59-1d7a76460a6f",
+    "customer_id": "346b0634-85c1-42e9-8b97-219a00330b5e",
+    "order_date": "2026-09-21",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "EUR",
+    "total_amount": 343.78
+  },
+  {
+    "order_id": "ad5b2577-02c7-409e-93dc-c0628deaa407",
+    "customer_id": "4c227b03-67fa-4efa-b214-02a46ede1564",
+    "order_date": "2026-10-06",
+    "status": "SHIPPED",
+    "shipped_date": "2026-12-02",
+    "currency": "USD",
+    "total_amount": 388.88
+  },
+  {
+    "order_id": "5c884be4-62ec-4b75-9bf3-fee9890405a7",
+    "customer_id": "5c7f4853-d8b8-499b-8251-9d65d160d93c",
+    "order_date": "2026-06-01",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-11",
+    "currency": "EUR",
+    "total_amount": 188.73
+  },
+  {
+    "order_id": "129a8211-f3bd-47f9-aa78-e556735ec23a",
+    "customer_id": "5c7f4853-d8b8-499b-8251-9d65d160d93c",
+    "order_date": "2026-06-11",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 237.67
+  },
+  {
+    "order_id": "2a8ef918-bab4-4b3f-b9a6-e5b4c42586d5",
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "order_date": "2026-07-02",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-21",
+    "currency": "GBP",
+    "total_amount": 379.44
+  },
+  {
+    "order_id": "8465cf58-b6c0-4053-b292-0982d6babcbf",
+    "customer_id": "f8208944-886d-43a3-88fa-a956257f5bd6",
+    "order_date": "2026-06-06",
+    "status": "DELIVERED",
+    "shipped_date": "2026-06-19",
+    "currency": "USD",
+    "total_amount": 301.03
+  },
+  {
+    "order_id": "c0461ce3-9397-41b4-8f2a-93d737cd82c1",
+    "customer_id": "b67fd2bd-cda5-4244-b0a3-1e88447cfab5",
+    "order_date": "2026-11-04",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-14",
+    "currency": "GBP",
+    "total_amount": 310.76
+  },
+  {
+    "order_id": "8d20ee02-a408-4561-8b9f-90bc28ea0448",
+    "customer_id": "91606686-dfa2-420f-ab93-449201a98afb",
+    "order_date": "2026-10-02",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 327.04
+  },
+  {
+    "order_id": "79465d31-240b-4622-b771-0a6636c194a3",
+    "customer_id": "92461004-7a0d-4e62-9faa-b5f91d7dd0db",
+    "order_date": "2026-11-15",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 40.47
+  },
+  {
+    "order_id": "bec2e1c3-cef6-404a-aa1e-d8f83ae63202",
+    "customer_id": "da4a7579-0e82-4736-a33a-ec589b4774c9",
+    "order_date": "2026-08-17",
+    "status": "DELIVERED",
+    "shipped_date": "2026-08-20",
+    "currency": "USD",
+    "total_amount": 47.25
+  },
+  {
+    "order_id": "a2c140d6-2767-4a39-90fe-0ad545ccdbbe",
+    "customer_id": "aa7e0fd3-9007-4a78-ac27-530b5d6821ad",
+    "order_date": "2026-10-15",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 49.47
+  },
+  {
+    "order_id": "c47d89da-f49d-438c-af82-88b07cfe2e97",
+    "customer_id": "12f10cdc-8e66-49cf-b480-417c9a9c9866",
+    "order_date": "2026-09-09",
+    "status": "DELIVERED",
+    "shipped_date": "2026-09-10",
+    "currency": "GBP",
+    "total_amount": 382.15
+  },
+  {
+    "order_id": "d0ffa22a-193e-4d2f-8607-513ce0603729",
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "order_date": "2026-07-17",
+    "status": "DELIVERED",
+    "shipped_date": "2026-07-26",
+    "currency": "GBP",
+    "total_amount": 96.3
+  },
+  {
+    "order_id": "0485ecb9-6a2a-4588-9d80-a16eb34a3d4d",
+    "customer_id": "09fdd5c8-7f01-40d3-9dc4-5c85937f4594",
+    "order_date": "2026-09-04",
+    "status": "DELIVERED",
+    "shipped_date": "2026-09-09",
+    "currency": "USD",
+    "total_amount": 437.38
+  },
+  {
+    "order_id": "93eddacc-7dd6-4c6f-8239-23dc0e56b7a1",
+    "customer_id": "391f1511-a9f0-4dd2-b2ea-0da837352af4",
+    "order_date": "2026-10-25",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 416.55
+  },
+  {
+    "order_id": "61b93b03-0946-472a-84a0-90e58e2c7a1b",
+    "customer_id": "92461004-7a0d-4e62-9faa-b5f91d7dd0db",
+    "order_date": "2026-11-10",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-10",
+    "currency": "USD",
+    "total_amount": 599.0
+  },
+  {
+    "order_id": "914e628e-7498-49dd-8e94-280748c3f317",
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "order_date": "2026-08-09",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "GBP",
+    "total_amount": 386.0
+  },
+  {
+    "order_id": "e65e0ab1-b238-4bc4-9582-e09bfcca9c04",
+    "customer_id": "4fcadf72-9aa1-476b-a2fa-d3b530153ff8",
+    "order_date": "2026-10-15",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 348.31
+  },
+  {
+    "order_id": "15f57818-60b1-4356-903d-e8460d655fa7",
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "order_date": "2026-09-16",
+    "status": "CANCELLED",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 353.63
+  },
+  {
+    "order_id": "32e4b4c0-abc5-40fe-8d37-3a3b35429892",
+    "customer_id": "391f1511-a9f0-4dd2-b2ea-0da837352af4",
+    "order_date": "2026-07-13",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-11",
+    "currency": "USD",
+    "total_amount": 195.33
+  },
+  {
+    "order_id": "079ebaa7-a7bb-4b72-b835-134f359c3a15",
+    "customer_id": "eace832d-7fac-459f-908e-fbb581288584",
+    "order_date": "2026-10-03",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-04",
+    "currency": "USD",
+    "total_amount": 263.07
+  },
+  {
+    "order_id": "bdcd1221-ef1f-46c2-aa87-5fa8d4b33e20",
+    "customer_id": "e56278d0-70a0-4ba4-9826-d47e7a5391a8",
+    "order_date": "2026-10-23",
+    "status": "PAID",
+    "shipped_date": null,
+    "currency": "GBP",
+    "total_amount": 100.84
+  },
+  {
+    "order_id": "f8886ce1-5620-4b76-bb08-b9a9f699c75c",
+    "customer_id": "18bd2a97-fca0-409f-a87f-1fd82a0fa715",
+    "order_date": "2026-07-26",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 256.57
+  },
+  {
+    "order_id": "1851fb04-7fb5-4449-ac3d-52ab19051af3",
+    "customer_id": "040b5810-9692-4638-903a-e58544847044",
+    "order_date": "2026-10-03",
+    "status": "DELIVERED",
+    "shipped_date": "2026-11-28",
+    "currency": "EUR",
+    "total_amount": 422.32
+  },
+  {
+    "order_id": "a8bda06b-7ecf-49ba-b321-26114f4f86e0",
+    "customer_id": "e81acb3d-7095-4351-ab20-a840bb9aba3f",
+    "order_date": "2026-09-21",
+    "status": "SHIPPED",
+    "shipped_date": "2026-10-03",
+    "currency": "USD",
+    "total_amount": 442.28
+  },
+  {
+    "order_id": "a1a970b0-9727-4e8d-9de8-46b4cc85f10a",
+    "customer_id": "0c75ac5a-3c4f-4cb0-ae30-d4c8a90f60e6",
+    "order_date": "2026-07-31",
+    "status": "NEW",
+    "shipped_date": null,
+    "currency": "USD",
+    "total_amount": 316.5
+  },
+  {
+    "order_id": "61789666-0af4-477b-a812-a13de1c8fe4e",
+    "customer_id": "eace832d-7fac-459f-908e-fbb581288584",
+    "order_date": "2026-06-19",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-31",
+    "currency": "USD",
+    "total_amount": 114.45
+  },
+  {
+    "order_id": "5e3c776c-b392-4b74-bf90-cf6a8dd7ead8",
+    "customer_id": "e81acb3d-7095-4351-ab20-a840bb9aba3f",
+    "order_date": "2026-08-30",
+    "status": "DELIVERED",
+    "shipped_date": "2026-12-19",
+    "currency": "EUR",
+    "total_amount": 330.04
+  },
+  {
+    "order_id": "f2c397ec-23cb-4da2-9eb5-8ade2fd11b64",
+    "customer_id": "71db744d-a89c-4f8d-89ab-5ac3740ca0f1",
+    "order_date": "2026-10-27",
+    "status": "DELIVERED",
+    "shipped_date": "2026-10-31",
+    "currency": "USD",
+    "total_amount": 519.35
+  }
+]

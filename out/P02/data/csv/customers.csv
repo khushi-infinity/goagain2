@@ -1,0 +1,41 @@
+customer_id,customer_no,full_name,email,country_code,signup_date,is_active
+2e694c2b-0c9e-4739-9e9f-e30b7479af9c,100001,Felix Varga,felix.varga.1@example.test,US,2025-12-12,false
+da4a7579-0e82-4736-a33a-ec589b4774c9,100002,Sara Singh,sara.singh.2@example.test,US,2026-03-21,true
+147c39da-20fe-4264-9102-7eaafb86a834,100003,Arjun Schmidt,arjun.schmidt.3@example.test,DE,2026-09-04,false
+25c3b383-a904-4cc8-9f3b-e109490e7c98,100004,Yuki Fischer,yuki.fischer.4@example.test,GB,2025-10-28,true
+989326fe-e5df-4b5f-9726-f4551f4092c7,100005,Zoe Varga,zoe.varga.5@example.test,GB,2025-03-01,true
+18bd2a97-fca0-409f-a87f-1fd82a0fa715,100006,Theo Novak,theo.novak.6 at example.test,US,2026-04-08,true
+eace832d-7fac-459f-908e-fbb581288584,100007,Grace Singh,grace.singh.7@example.test,DE,2025-06-13,false
+0cc71f32-a1f5-4805-a96d-2a92001b1609,100008,Mei Yilmaz,mei.yilmaz.8@example.test,IN,2024-05-27,false
+fe4ac619-27f7-49d1-8641-4b7be2ebe265,100009,Victor<>ischer,victor.fischer.9@example.test,SG,2026-11-10,true
+391f1511-a9f0-4dd2-b2ea-0da837352af4,100010,Clara Weber,clara.weber.10@example.test,FR,2025-06-19,true
+550fb3c2-6db9-4010-86f9-892004ad14d2,100011,Omar Walsh,omar.walsh.11@example.test,GB,2024-06-20,true
+53c58d9b-24a6-4559-81b2-1398e644c157,100012,Zara Walsh,zara.walsh.12@example.test,US,2025-07-28,true
+2261a592-75fe-43ab-8870-5e3c0f1caa66,100013,Lina Rossi,lina.rossi.13@example.test,GB,2024-03-19,true
+e56278d0-70a0-4ba4-9826-d47e7a5391a8,100014,Lina Jensen,lina.jensen.14@example.test,US,2026-01-28,true
+a444df4e-aa0b-4def-ae9e-03be49e016d9,100016,Maya Wagner,maya.wagner.16@example.test,GB,2026-09-13,false
+c56a094e-19a1-443f-96f3-7dacd46e05f7,100017,Mei Laine,mei.laine.17@example.test,FR,2024-12-28,false
+f8208944-886d-43a3-88fa-a956257f5bd6,100018,,luca.chen.18@example.test,IN,2024-06-22,true
+b67fd2bd-cda5-4244-b0a3-1e88447cfab5,100019,Yara Khan,yara.khan.19@example.test,DE,2025-08-31,false
+4c227b03-67fa-4efa-b214-02a46ede1564,100020,Maya Okafor,maya.okafor.20@example.test,GB,2025-10-22,true
+73acacb1-1982-44ab-bd41-d5493203663c,100021,Mei Yilmaz,mei.yilmaz.21@example.test,DE,2024-08-20,true
+aa7e0fd3-9007-4a78-ac27-530b5d6821ad,100022,Hana Sato,hana.sato.22@example.test,AU,2025-12-26,false
+93ec5778-7255-4332-b5ba-830b56af9958,100023,Ben Novak,ben.novak.23@example.test,US,2025-07-10,true
+09fdd5c8-7f01-40d3-9dc4-5c85937f4594,100024,Noah Quinn,noah.quinn.24@example.test,DE,2024-01-06,true
+346b0634-85c1-42e9-8b97-219a00330b5e,100025,Nora Rossi,nora.rossi.25@example.test,GB,2024-04-28,true
+0c75ac5a-3c4f-4cb0-ae30-d4c8a90f60e6,100026,Rafael Walsh,rafael.walsh.26@example.test,US,2025-11-19,true
+efe4dccb-9b05-4bf1-b5d3-2229f1aecda5,100027,Priya Chen,priya.chen.27@example.test,SG,2024-08-19,true
+91606686-dfa2-420f-ab93-449201a98afb,100028,Zara Lopez,zara.lopez.28@example.test,US,2026-05-14,true
+12f10cdc-8e66-49cf-b480-417c9a9c9866,100029,Tariq Rivera,tariq.rivera.29@example.test,GB,2024-05-24,true
+040b5810-9692-4638-903a-e58544847044,100030,Elena Wagner,elena.wagner.30@example.test,GB,2025-11-17,true
+92461004-7a0d-4e62-9faa-b5f91d7dd0db,100031,Sofia Mehta,sofia.mehta.31@example.test,GB,2025-01-12,true
+aed36f45-ef6e-4f68-bf3f-eed57bea0ed8,100032,Tariq Lopez,tariq.lopez.32@example.test,FR,2025-03-07,true
+71db744d-a89c-4f8d-89ab-5ac3740ca0f1,100033,Zoe Lopez,zoe.lopez.33@example.test,US,2024-02-04,false
+011212dd-3016-49eb-a17e-e46fac521c3b,100034,Aarav Garcia,aarav.garcia.34@example.test,IN,2026-10-15,true
+e2993b3b-8dde-434b-a805-fe69664d398e,100035,Uma Walsh,uma.walsh.35@example.test,US,2024-04-30,true
+6e48fa8e-9297-4ded-b730-7cbaa31a01ee,100036,Chen Patel,chen.patel.36@example.test,SG,2025-04-02,true
+1686e1a4-e3c7-414a-a1d6-7f5d46da3849,100037,Omar Okafor,omar.okafor.37@example.test,DE,2024-12-03,true
+e81acb3d-7095-4351-ab20-a840bb9aba3f,100038,Kai Yilmaz,kai.yilmaz.38@example.test,US,2025-12-26,true
+4fcadf72-9aa1-476b-a2fa-d3b530153ff8,100039,Jonas Weber,jonas.weber.39@example.test,FR,2024-02-23,true
+d8092de6-45d7-4422-ad91-05f28e6d317b,100040,Elena Park,elena.park.40@example.test,IN,2025-03-21,false
+eace832d-7fac-459f-908e-fbb581288584,100007,Grace Singh,grace.singh.7@example.test,DE,2025-06-13,false

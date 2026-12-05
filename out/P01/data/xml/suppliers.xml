@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset entity="suppliers" records="6">
+  <record>
+    <supplier_id>SUP-001</supplier_id>
+    <supplier_name>Northwind Partners</supplier_name>
+    <country_code>DE</country_code>
+    <website>https://northwind-partners.example.com</website>
+  </record>
+  <record>
+    <supplier_id>SUP-002</supplier_id>
+    <supplier_name>Meadow Works</supplier_name>
+    <country_code>GB</country_code>
+    <website>https://meadow-works.example.com</website>
+  </record>
+  <record>
+    <supplier_id>SUP-003</supplier_id>
+    <supplier_name>Brightpath Trading</supplier_name>
+    <country_code>DE</country_code>
+    <website>https://brightpath-trading.example.com</website>
+  </record>
+  <record>
+    <supplier_id>SUP-004</supplier_id>
+    <supplier_name>Silverline Supply</supplier_name>
+    <country_code>US</country_code>
+    <website>https://silverline-supply.example.com</website>
+  </record>
+  <record>
+    <supplier_id>SUP-005</supplier_id>
+    <supplier_name>Nimbus Systems</supplier_name>
+    <country_code>IN</country_code>
+    <website nil="true"/>
+  </record>
+  <record>
+    <supplier_id>SUP-006</supplier_id>
+    <supplier_name>Nimbus Trading</supplier_name>
+    <country_code>DE</country_code>
+    <website nil="true"/>
+  </record>
+</dataset>

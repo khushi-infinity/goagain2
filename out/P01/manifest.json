@@ -1,0 +1,362 @@
+{
+  "manifest_version": "1.0",
+  "pack_id": "P01_retail_orders_valid",
+  "config_id": "P01-retail-orders-valid",
+  "config_file": "generation_config.json",
+  "config_sha256": "163e4ff6de7c368819b756a1fe4f0632b06ed5ac636e03027734985d5754878e",
+  "schema": {
+    "schema_id": "retail_orders",
+    "schema_version": "1.0.0",
+    "file": "01_schemas/relational_etl/retail_orders.canonical.json",
+    "sha256": "89a2ad9d27b85294a4d1d9682a32065dcd7c32273c7f34b79de1489d7bcda40c"
+  },
+  "seed": 20261125,
+  "profile": "valid",
+  "generator": {
+    "name": "synthforge",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-05T20:31:26Z",
+  "record_counts": {
+    "suppliers": 6,
+    "products": 20,
+    "customers": 40,
+    "loyalty_accounts": 27,
+    "orders": 80,
+    "order_items": 213
+  },
+  "applied_rules": [],
+  "expected_quality": {
+    "validity_rate": {
+      "suppliers": 1.0,
+      "products": 1.0,
+      "customers": 1.0,
+      "loyalty_accounts": 1.0,
+      "orders": 1.0,
+      "order_items": 1.0
+    },
+    "deliberate_findings": 0
+  },
+  "results": {
+    "status": "PASS",
+    "validity_rate": 1.0,
+    "findings": 0
+  },
+  "outputs": [
+    {
+      "file_id": "F001",
+      "path": "P01/data/csv/suppliers.csv",
+      "format": "csv",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 363,
+      "sha256": "256c4cdbd704fcca2f85b55879275fa61c1d093db8de943eff2776c6031d3ea1"
+    },
+    {
+      "file_id": "F002",
+      "path": "P01/data/csv/products.csv",
+      "format": "csv",
+      "entity": "products",
+      "records": 20,
+      "bytes": 1053,
+      "sha256": "4786b1600665ffb091ab0294b7d195df648529a8e4d4f92d6a3ce789e5f862ff"
+    },
+    {
+      "file_id": "F003",
+      "path": "P01/data/csv/customers.csv",
+      "format": "csv",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 4155,
+      "sha256": "88de4aa835363a6e8a9b04bf43c19b38fcf3090555c4d9d1ca9fc7c5f38b9960"
+    },
+    {
+      "file_id": "F004",
+      "path": "P01/data/csv/loyalty_accounts.csv",
+      "format": "csv",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 2008,
+      "sha256": "4ef77e1588e83b50419aa2150f2f22f3797225a8e7d71cbd7938bb89af17378c"
+    },
+    {
+      "file_id": "F005",
+      "path": "P01/data/csv/orders.csv",
+      "format": "csv",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 8913,
+      "sha256": "284ab828a73f9d1e72b5a61cedff1336a0dd1db1398d133096514d371274ad1f"
+    },
+    {
+      "file_id": "F006",
+      "path": "P01/data/csv/order_items.csv",
+      "format": "csv",
+      "entity": "order_items",
+      "records": 213,
+      "bytes": 13326,
+      "sha256": "5558a89adaa23cbac0f0df9546bd38af96b3e414aaff79390b709427aab1d939"
+    },
+    {
+      "file_id": "F007",
+      "path": "P01/data/json/suppliers.json",
+      "format": "json",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 893,
+      "sha256": "99b96acca8b26273f5af24a50445c789cb950230b5b545d8620daf3bfd823f42"
+    },
+    {
+      "file_id": "F008",
+      "path": "P01/data/json/products.json",
+      "format": "json",
+      "entity": "products",
+      "records": 20,
+      "bytes": 3577,
+      "sha256": "3d019e2dd48f6b03156adc0f92e005e410bc8aed49c5bcd72385de23213d2533"
+    },
+    {
+      "file_id": "F009",
+      "path": "P01/data/json/customers.json",
+      "format": "json",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 10043,
+      "sha256": "978f69338bcef781f3cc03e22ea21473b040b5e7421d04849034954d9500fc71"
+    },
+    {
+      "file_id": "F010",
+      "path": "P01/data/json/loyalty_accounts.json",
+      "format": "json",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 4901,
+      "sha256": "bd08721f857c889897a7fdde65a0057e45c38306eb8bf286995c0e7aaa8591a4"
+    },
+    {
+      "file_id": "F011",
+      "path": "P01/data/json/orders.json",
+      "format": "json",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 20906,
+      "sha256": "501f2f065b9ccc43829aed36c443fd06344b63ca2bdc8c9c53f1d90af3e0c6d4"
+    },
+    {
+      "file_id": "F012",
+      "path": "P01/data/json/order_items.json",
+      "format": "json",
+      "entity": "order_items",
+      "records": 213,
+      "bytes": 37118,
+      "sha256": "0df91f61d10017dd7f85e91249348766b800ba5c2c1c3827b06a7a00ac4230c7"
+    },
+    {
+      "file_id": "F013",
+      "path": "P01/data/jsonl/suppliers.jsonl",
+      "format": "jsonl",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 752,
+      "sha256": "2304a99013e6577de825e352d80232c43ac9846bc80cc6aab96b2f1934c56f49"
+    },
+    {
+      "file_id": "F014",
+      "path": "P01/data/jsonl/products.jsonl",
+      "format": "jsonl",
+      "entity": "products",
+      "records": 20,
+      "bytes": 2954,
+      "sha256": "9899e5262fa3a64319b733a201de9a0ef9baca63be49269a7104c7baa1489e75"
+    },
+    {
+      "file_id": "F015",
+      "path": "P01/data/jsonl/customers.jsonl",
+      "format": "jsonl",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 8640,
+      "sha256": "5f360ae51b65cc69716b322b7a2192331c700bd313576d0871554d3b803bf248"
+    },
+    {
+      "file_id": "F016",
+      "path": "P01/data/jsonl/loyalty_accounts.jsonl",
+      "format": "jsonl",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 4169,
+      "sha256": "085eee25796a6244af9777b0bf2d400eeb32294970ec2c7cbd1a4f3da79aa77c"
+    },
+    {
+      "file_id": "F017",
+      "path": "P01/data/jsonl/orders.jsonl",
+      "format": "jsonl",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 18103,
+      "sha256": "dcb7dedc1113bb3032e5a27411b5ed49781bebb7b1e9ba8b7bc595c785ac9bc4"
+    },
+    {
+      "file_id": "F018",
+      "path": "P01/data/jsonl/order_items.jsonl",
+      "format": "jsonl",
+      "entity": "order_items",
+      "records": 213,
+      "bytes": 30512,
+      "sha256": "ab917cd76c5575bed53ac4240f3b9162c84dd88a8281558a5c6cf75d9dec852c"
+    },
+    {
+      "file_id": "F019",
+      "path": "P01/data/xml/suppliers.xml",
+      "format": "xml",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 1281,
+      "sha256": "5aa1a0ef9bc21cff3729b4f52eee35a72c789e0d32f7e5ac315655b302b758c5"
+    },
+    {
+      "file_id": "F020",
+      "path": "P01/data/xml/products.xml",
+      "format": "xml",
+      "entity": "products",
+      "records": 20,
+      "bytes": 4973,
+      "sha256": "dff35990cdb139cd9666cfd28f58f58db6b5120a7e973cd87817537e167ab9c2"
+    },
+    {
+      "file_id": "F021",
+      "path": "P01/data/xml/customers.xml",
+      "format": "xml",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 13052,
+      "sha256": "373b9b87d13598d765e373e753771834ed949501951789cffb5a9973ed58d895"
+    },
+    {
+      "file_id": "F022",
+      "path": "P01/data/xml/loyalty_accounts.xml",
+      "format": "xml",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 6482,
+      "sha256": "67b629587239c0db6807acd8d3d8156c04770b7681b8fcc75bdbb192bbf0669e"
+    },
+    {
+      "file_id": "F023",
+      "path": "P01/data/xml/orders.xml",
+      "format": "xml",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 26420,
+      "sha256": "c0aed0faa6c5a9d0b77a5a61c6bb4a7bd029b084982d637efc7ad194f248033a"
+    },
+    {
+      "file_id": "F024",
+      "path": "P01/data/xml/order_items.xml",
+      "format": "xml",
+      "entity": "order_items",
+      "records": 213,
+      "bytes": 49366,
+      "sha256": "81cbaea183756c668987b68db7991ca3958f51710de460d929afc9cf6af2f4d3"
+    },
+    {
+      "file_id": "F025",
+      "path": "P01/data/sql_insert/retail_orders_inserts.sql",
+      "format": "sql_insert",
+      "entity": "all",
+      "records": 386,
+      "bytes": 72943,
+      "sha256": "21a3e396f4d1c436d161e893b7e3964442ea527cafefb5b1f33aa374010ca760"
+    },
+    {
+      "file_id": "F026",
+      "path": "P01/data/parquet/suppliers.parquet",
+      "format": "parquet",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 1670,
+      "sha256": "4789cfffd2f517a229829d631f2f41a5862cfaf832687650a8af0370a1172131"
+    },
+    {
+      "file_id": "F027",
+      "path": "P01/data/parquet/products.parquet",
+      "format": "parquet",
+      "entity": "products",
+      "records": 20,
+      "bytes": 2488,
+      "sha256": "d152a687dc9e66e2bd4deb362fa643baae1503e5fb473dcc78ff8f829d4444c0"
+    },
+    {
+      "file_id": "F028",
+      "path": "P01/data/parquet/customers.parquet",
+      "format": "parquet",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 5335,
+      "sha256": "57391db336be585ce8826e1e9155539d291b44bf33a00d2df7141d58a87642aa"
+    },
+    {
+      "file_id": "F029",
+      "path": "P01/data/parquet/loyalty_accounts.parquet",
+      "format": "parquet",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 3248,
+      "sha256": "587af88e5b7f5ae6e9695dd4840df6c4d10d37709810dc5eb58b35a67971cad5"
+    },
+    {
+      "file_id": "F030",
+      "path": "P01/data/parquet/orders.parquet",
+      "format": "parquet",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 7947,
+      "sha256": "9fba03c88494e16e22f9bf6755e62bc421524141eab5539e3d01a37857d36bfa"
+    },
+    {
+      "file_id": "F031",
+      "path": "P01/data/parquet/order_items.parquet",
+      "format": "parquet",
+      "entity": "order_items",
+      "records": 213,
+      "bytes": 6563,
+      "sha256": "7a389eea2765b0152a273b6a0991d0c1742dad1b5ebc9df457e7190d6f24041e"
+    },
+    {
+      "file_id": "F032",
+      "path": "P01/data/xlsx/retail_orders.xlsx",
+      "format": "xlsx",
+      "entity": "all (one sheet per entity)",
+      "records": 386,
+      "bytes": 27177,
+      "sha256": "4ee5ae3597a2fa605d932e74f0e1633e9ba8dcb30a649dda71154ca0d704425c"
+    },
+    {
+      "file_id": "F033",
+      "path": "P01/anomaly_ledger.csv",
+      "format": "csv",
+      "entity": "ledger",
+      "records": 0,
+      "bytes": 145,
+      "sha256": "4525d0fdabae8f118624ff25df136383cd7ab0437182f48f631ed9a9092e833e"
+    },
+    {
+      "file_id": "F034",
+      "path": "P01/quality_report.json",
+      "format": "json",
+      "entity": "report",
+      "records": null,
+      "bytes": 9549,
+      "sha256": "f4a7439e123193fbc21c70080cda16fdf5b3133642d7a1e19dc97dba63d35514"
+    },
+    {
+      "file_id": "F035",
+      "path": "P01/quality_report.md",
+      "format": "markdown",
+      "entity": "report",
+      "records": null,
+      "bytes": 4240,
+      "sha256": "f2cb17e349aa1b67e78668a3a1669486389717f141b19db00604bb7574d1e73f"
+    }
+  ]
+}

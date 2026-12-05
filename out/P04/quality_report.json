@@ -1,0 +1,268 @@
+{
+  "report_version": "1.0",
+  "pack_id": "P04_appointments_api_negative",
+  "config_id": "P04-appointments-api-negative",
+  "schema_id": "service_appointments_api",
+  "schema_version": "1.0.0",
+  "seed": 20261201,
+  "profile": "negative",
+  "summary": {
+    "status": "PASS",
+    "total_records": 32,
+    "valid_records": 15,
+    "validity_rate": 0.4688,
+    "ledger_entries": 17,
+    "deliberate_failures_expected": 17,
+    "checks_failed_or_flagged": 17,
+    "missed_defects": 0,
+    "unexplained_findings": 0,
+    "notes": []
+  },
+  "volume": [
+    {
+      "entity": "appointment_request",
+      "requested": "20 single + 8 batch items",
+      "generated": 28
+    },
+    {
+      "entity": "appointment_created",
+      "requested": "4 response contract cases",
+      "generated": 4
+    }
+  ],
+  "quality_mix": [
+    {
+      "entity": "appointment_request",
+      "records": 28,
+      "requested_bad_pct": 60,
+      "generated_bad_rows": 15,
+      "detected_bad_rows": 15,
+      "requested_anomaly_pct": 0,
+      "generated_anomaly_rows": 0,
+      "flagged_anomaly_rows": 0,
+      "boundary_valid_rows": 0,
+      "valid_records": 13,
+      "validity_rate": 0.4643
+    },
+    {
+      "entity": "appointment_created",
+      "records": 4,
+      "requested_bad_pct": 60,
+      "generated_bad_rows": 2,
+      "detected_bad_rows": 2,
+      "requested_anomaly_pct": 0,
+      "generated_anomaly_rows": 0,
+      "flagged_anomaly_rows": 0,
+      "boundary_valid_rows": 0,
+      "valid_records": 2,
+      "validity_rate": 0.5
+    }
+  ],
+  "defects_by_type": [
+    {
+      "defect_id": "EXCESSIVE_LENGTH",
+      "requested_rows": 1,
+      "injected_rows": 1,
+      "detected_rows": 1
+    },
+    {
+      "defect_id": "ILLEGAL_CHARACTERS",
+      "requested_rows": 1,
+      "injected_rows": 1,
+      "detected_rows": 1
+    },
+    {
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "requested_rows": 3,
+      "injected_rows": 3,
+      "detected_rows": 3
+    },
+    {
+      "defect_id": "INVALID_ENUM",
+      "requested_rows": 3,
+      "injected_rows": 3,
+      "detected_rows": 3
+    },
+    {
+      "defect_id": "INVALID_TYPE",
+      "requested_rows": 2,
+      "injected_rows": 2,
+      "detected_rows": 2
+    },
+    {
+      "defect_id": "MALFORMED_DATE",
+      "requested_rows": 1,
+      "injected_rows": 1,
+      "detected_rows": 1
+    },
+    {
+      "defect_id": "MISSING_FIELD",
+      "requested_rows": 2,
+      "injected_rows": 2,
+      "detected_rows": 2
+    },
+    {
+      "defect_id": "NULL_VALUE",
+      "requested_rows": 1,
+      "injected_rows": 1,
+      "detected_rows": 1
+    },
+    {
+      "defect_id": "OUT_OF_RANGE",
+      "requested_rows": 3,
+      "injected_rows": 3,
+      "detected_rows": 3
+    }
+  ],
+  "checks": [
+    {
+      "entity": "appointment_created",
+      "check": "enum",
+      "class": "failure",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "entity": "appointment_created",
+      "check": "required",
+      "class": "failure",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "array_size",
+      "class": "failure",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "enum",
+      "class": "failure",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "length",
+      "class": "failure",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "pattern",
+      "class": "failure",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "range",
+      "class": "failure",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "required",
+      "class": "failure",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "rule:R01",
+      "class": "failure",
+      "expected": 2,
+      "actual": 2,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "rule:R02",
+      "class": "failure",
+      "expected": 1,
+      "actual": 1,
+      "match": true
+    },
+    {
+      "entity": "appointment_request",
+      "check": "type",
+      "class": "failure",
+      "expected": 3,
+      "actual": 3,
+      "match": true
+    }
+  ],
+  "referential_integrity": [],
+  "rule_conformance": [
+    {
+      "rule_id": "R01",
+      "entity": "appointment_request",
+      "description": "end_time is after start_time.",
+      "violations_expected": 2,
+      "violations_found": 2
+    },
+    {
+      "rule_id": "R02",
+      "entity": "appointment_request",
+      "description": "An appointment lasts at most 240 minutes.",
+      "violations_expected": 1,
+      "violations_found": 1
+    }
+  ],
+  "outputs": [
+    {
+      "file": "P04/data/requests.jsonl",
+      "format": "jsonl",
+      "records": 20,
+      "parsed_ok": true
+    },
+    {
+      "file": "P04/data/responses.jsonl",
+      "format": "jsonl",
+      "records": 20,
+      "parsed_ok": true
+    },
+    {
+      "file": "P04/data/batch_request.json",
+      "format": "json",
+      "records": 1,
+      "parsed_ok": true
+    },
+    {
+      "file": "P04/data/batch_response.json",
+      "format": "json",
+      "records": 1,
+      "parsed_ok": true
+    },
+    {
+      "file": "P04/data/response_contract_cases.jsonl",
+      "format": "jsonl",
+      "records": 4,
+      "parsed_ok": true
+    },
+    {
+      "file": "P04/data/expected_validation_outcomes.csv",
+      "format": "csv",
+      "records": 32,
+      "parsed_ok": true
+    }
+  ],
+  "reproducibility": {
+    "seed": 20261201,
+    "rerun_rule": "Same configuration file, same seed and same generator version produce byte-identical output files. Compare the sha256 values in manifest.json."
+  },
+  "missed_defects": [],
+  "unexplained_findings": []
+}

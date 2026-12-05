@@ -1,0 +1,38 @@
+[
+  {
+    "supplier_id": "SUP-001",
+    "supplier_name": "Northwind Partners",
+    "country_code": "DE",
+    "website": "https://northwind-partners.example.com"
+  },
+  {
+    "supplier_id": "SUP-002",
+    "supplier_name": "Meadow Works",
+    "country_code": "GB",
+    "website": "https://meadow-works.example.com"
+  },
+  {
+    "supplier_id": "SUP-003",
+    "supplier_name": "Brightpath Trading",
+    "country_code": "DE",
+    "website": "https://brightpath-trading.example.com"
+  },
+  {
+    "supplier_id": "SUP-004",
+    "supplier_name": "Silverline Supply",
+    "country_code": "US",
+    "website": "https://silverline-supply.example.com"
+  },
+  {
+    "supplier_id": "SUP-005",
+    "supplier_name": "Nimbus Systems",
+    "country_code": "IN",
+    "website": null
+  },
+  {
+    "supplier_id": "SUP-006",
+    "supplier_name": "Nimbus Trading",
+    "country_code": "DE",
+    "website": null
+  }
+]

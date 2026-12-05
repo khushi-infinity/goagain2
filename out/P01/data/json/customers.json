@@ -1,0 +1,362 @@
+[
+  {
+    "customer_id": "2e694c2b-0c9e-4739-9e9f-e30b7479af9c",
+    "customer_no": 100001,
+    "full_name": "Felix Varga",
+    "email": "felix.varga.1@example.test",
+    "country_code": "US",
+    "signup_date": "2025-12-12",
+    "is_active": false
+  },
+  {
+    "customer_id": "da4a7579-0e82-4736-a33a-ec589b4774c9",
+    "customer_no": 100002,
+    "full_name": "Sara Singh",
+    "email": "sara.singh.2@example.test",
+    "country_code": "US",
+    "signup_date": "2026-03-21",
+    "is_active": true
+  },
+  {
+    "customer_id": "147c39da-20fe-4264-9102-7eaafb86a834",
+    "customer_no": 100003,
+    "full_name": "Arjun Schmidt",
+    "email": "arjun.schmidt.3@example.test",
+    "country_code": "DE",
+    "signup_date": "2026-09-04",
+    "is_active": false
+  },
+  {
+    "customer_id": "25c3b383-a904-4cc8-9f3b-e109490e7c98",
+    "customer_no": 100004,
+    "full_name": "Yuki Fischer",
+    "email": "yuki.fischer.4@example.test",
+    "country_code": "GB",
+    "signup_date": "2025-10-28",
+    "is_active": true
+  },
+  {
+    "customer_id": "989326fe-e5df-4b5f-9726-f4551f4092c7",
+    "customer_no": 100005,
+    "full_name": "Zoe Varga",
+    "email": "zoe.varga.5@example.test",
+    "country_code": "GB",
+    "signup_date": "2025-03-01",
+    "is_active": true
+  },
+  {
+    "customer_id": "18bd2a97-fca0-409f-a87f-1fd82a0fa715",
+    "customer_no": 100006,
+    "full_name": "Theo Novak",
+    "email": "theo.novak.6@example.test",
+    "country_code": "US",
+    "signup_date": "2026-04-08",
+    "is_active": true
+  },
+  {
+    "customer_id": "eace832d-7fac-459f-908e-fbb581288584",
+    "customer_no": 100007,
+    "full_name": "Grace Singh",
+    "email": "grace.singh.7@example.test",
+    "country_code": "DE",
+    "signup_date": "2025-06-13",
+    "is_active": false
+  },
+  {
+    "customer_id": "0cc71f32-a1f5-4805-a96d-2a92001b1609",
+    "customer_no": 100008,
+    "full_name": "Mei Yilmaz",
+    "email": "mei.yilmaz.8@example.test",
+    "country_code": "IN",
+    "signup_date": "2024-05-27",
+    "is_active": false
+  },
+  {
+    "customer_id": "fe4ac619-27f7-49d1-8641-4b7be2ebe265",
+    "customer_no": 100009,
+    "full_name": "Victor Fischer",
+    "email": "victor.fischer.9@example.test",
+    "country_code": "SG",
+    "signup_date": "2026-11-10",
+    "is_active": true
+  },
+  {
+    "customer_id": "391f1511-a9f0-4dd2-b2ea-0da837352af4",
+    "customer_no": 100010,
+    "full_name": "Clara Weber",
+    "email": "clara.weber.10@example.test",
+    "country_code": "FR",
+    "signup_date": "2025-06-19",
+    "is_active": true
+  },
+  {
+    "customer_id": "550fb3c2-6db9-4010-86f9-892004ad14d2",
+    "customer_no": 100011,
+    "full_name": "Omar Walsh",
+    "email": "omar.walsh.11@example.test",
+    "country_code": "GB",
+    "signup_date": "2024-06-20",
+    "is_active": true
+  },
+  {
+    "customer_id": "53c58d9b-24a6-4559-81b2-1398e644c157",
+    "customer_no": 100012,
+    "full_name": "Zara Walsh",
+    "email": "zara.walsh.12@example.test",
+    "country_code": "US",
+    "signup_date": "2025-07-28",
+    "is_active": true
+  },
+  {
+    "customer_id": "2261a592-75fe-43ab-8870-5e3c0f1caa66",
+    "customer_no": 100013,
+    "full_name": "Lina Rossi",
+    "email": "lina.rossi.13@example.test",
+    "country_code": "GB",
+    "signup_date": "2024-03-19",
+    "is_active": true
+  },
+  {
+    "customer_id": "e56278d0-70a0-4ba4-9826-d47e7a5391a8",
+    "customer_no": 100014,
+    "full_name": "Lina Jensen",
+    "email": "lina.jensen.14@example.test",
+    "country_code": "US",
+    "signup_date": "2026-01-28",
+    "is_active": true
+  },
+  {
+    "customer_id": "5c7f4853-d8b8-499b-8251-9d65d160d93c",
+    "customer_no": 100015,
+    "full_name": "Yuki Young",
+    "email": "yuki.young.15@example.test",
+    "country_code": "FR",
+    "signup_date": "2025-09-22",
+    "is_active": false
+  },
+  {
+    "customer_id": "a444df4e-aa0b-4def-ae9e-03be49e016d9",
+    "customer_no": 100016,
+    "full_name": "Maya Wagner",
+    "email": "maya.wagner.16@example.test",
+    "country_code": "GB",
+    "signup_date": "2026-09-13",
+    "is_active": false
+  },
+  {
+    "customer_id": "c56a094e-19a1-443f-96f3-7dacd46e05f7",
+    "customer_no": 100017,
+    "full_name": "Mei Laine",
+    "email": "mei.laine.17@example.test",
+    "country_code": "FR",
+    "signup_date": "2024-12-28",
+    "is_active": false
+  },
+  {
+    "customer_id": "f8208944-886d-43a3-88fa-a956257f5bd6",
+    "customer_no": 100018,
+    "full_name": "Luca Chen",
+    "email": "luca.chen.18@example.test",
+    "country_code": "IN",
+    "signup_date": "2024-06-22",
+    "is_active": true
+  },
+  {
+    "customer_id": "b67fd2bd-cda5-4244-b0a3-1e88447cfab5",
+    "customer_no": 100019,
+    "full_name": "Yara Khan",
+    "email": "yara.khan.19@example.test",
+    "country_code": "DE",
+    "signup_date": "2025-08-31",
+    "is_active": false
+  },
+  {
+    "customer_id": "4c227b03-67fa-4efa-b214-02a46ede1564",
+    "customer_no": 100020,
+    "full_name": "Maya Okafor",
+    "email": "maya.okafor.20@example.test",
+    "country_code": "GB",
+    "signup_date": "2025-10-22",
+    "is_active": true
+  },
+  {
+    "customer_id": "73acacb1-1982-44ab-bd41-d5493203663c",
+    "customer_no": 100021,
+    "full_name": "Mei Yilmaz",
+    "email": "mei.yilmaz.21@example.test",
+    "country_code": "DE",
+    "signup_date": "2024-08-20",
+    "is_active": true
+  },
+  {
+    "customer_id": "aa7e0fd3-9007-4a78-ac27-530b5d6821ad",
+    "customer_no": 100022,
+    "full_name": "Hana Sato",
+    "email": "hana.sato.22@example.test",
+    "country_code": "AU",
+    "signup_date": "2025-12-26",
+    "is_active": false
+  },
+  {
+    "customer_id": "93ec5778-7255-4332-b5ba-830b56af9958",
+    "customer_no": 100023,
+    "full_name": "Ben Novak",
+    "email": "ben.novak.23@example.test",
+    "country_code": "US",
+    "signup_date": "2025-07-10",
+    "is_active": true
+  },
+  {
+    "customer_id": "09fdd5c8-7f01-40d3-9dc4-5c85937f4594",
+    "customer_no": 100024,
+    "full_name": "Noah Quinn",
+    "email": "noah.quinn.24@example.test",
+    "country_code": "DE",
+    "signup_date": "2024-01-06",
+    "is_active": true
+  },
+  {
+    "customer_id": "346b0634-85c1-42e9-8b97-219a00330b5e",
+    "customer_no": 100025,
+    "full_name": "Nora Rossi",
+    "email": "nora.rossi.25@example.test",
+    "country_code": "GB",
+    "signup_date": "2024-04-28",
+    "is_active": true
+  },
+  {
+    "customer_id": "0c75ac5a-3c4f-4cb0-ae30-d4c8a90f60e6",
+    "customer_no": 100026,
+    "full_name": "Rafael Walsh",
+    "email": "rafael.walsh.26@example.test",
+    "country_code": "US",
+    "signup_date": "2025-11-19",
+    "is_active": true
+  },
+  {
+    "customer_id": "efe4dccb-9b05-4bf1-b5d3-2229f1aecda5",
+    "customer_no": 100027,
+    "full_name": "Priya Chen",
+    "email": "priya.chen.27@example.test",
+    "country_code": "SG",
+    "signup_date": "2024-08-19",
+    "is_active": true
+  },
+  {
+    "customer_id": "91606686-dfa2-420f-ab93-449201a98afb",
+    "customer_no": 100028,
+    "full_name": "Zara Lopez",
+    "email": "zara.lopez.28@example.test",
+    "country_code": "US",
+    "signup_date": "2026-05-14",
+    "is_active": true
+  },
+  {
+    "customer_id": "12f10cdc-8e66-49cf-b480-417c9a9c9866",
+    "customer_no": 100029,
+    "full_name": "Tariq Rivera",
+    "email": "tariq.rivera.29@example.test",
+    "country_code": "GB",
+    "signup_date": "2024-05-24",
+    "is_active": true
+  },
+  {
+    "customer_id": "040b5810-9692-4638-903a-e58544847044",
+    "customer_no": 100030,
+    "full_name": "Elena Wagner",
+    "email": "elena.wagner.30@example.test",
+    "country_code": "GB",
+    "signup_date": "2025-11-17",
+    "is_active": true
+  },
+  {
+    "customer_id": "92461004-7a0d-4e62-9faa-b5f91d7dd0db",
+    "customer_no": 100031,
+    "full_name": "Sofia Mehta",
+    "email": "sofia.mehta.31@example.test",
+    "country_code": "GB",
+    "signup_date": "2025-01-12",
+    "is_active": true
+  },
+  {
+    "customer_id": "aed36f45-ef6e-4f68-bf3f-eed57bea0ed8",
+    "customer_no": 100032,
+    "full_name": "Tariq Lopez",
+    "email": "tariq.lopez.32@example.test",
+    "country_code": "FR",
+    "signup_date": "2025-03-07",
+    "is_active": true
+  },
+  {
+    "customer_id": "71db744d-a89c-4f8d-89ab-5ac3740ca0f1",
+    "customer_no": 100033,
+    "full_name": "Zoe Lopez",
+    "email": "zoe.lopez.33@example.test",
+    "country_code": "US",
+    "signup_date": "2024-02-04",
+    "is_active": false
+  },
+  {
+    "customer_id": "011212dd-3016-49eb-a17e-e46fac521c3b",
+    "customer_no": 100034,
+    "full_name": "Aarav Garcia",
+    "email": "aarav.garcia.34@example.test",
+    "country_code": "IN",
+    "signup_date": "2026-10-15",
+    "is_active": true
+  },
+  {
+    "customer_id": "e2993b3b-8dde-434b-a805-fe69664d398e",
+    "customer_no": 100035,
+    "full_name": "Uma Walsh",
+    "email": "uma.walsh.35@example.test",
+    "country_code": "US",
+    "signup_date": "2024-04-30",
+    "is_active": true
+  },
+  {
+    "customer_id": "6e48fa8e-9297-4ded-b730-7cbaa31a01ee",
+    "customer_no": 100036,
+    "full_name": "Chen Patel",
+    "email": "chen.patel.36@example.test",
+    "country_code": "SG",
+    "signup_date": "2025-04-02",
+    "is_active": true
+  },
+  {
+    "customer_id": "1686e1a4-e3c7-414a-a1d6-7f5d46da3849",
+    "customer_no": 100037,
+    "full_name": "Omar Okafor",
+    "email": "omar.okafor.37@example.test",
+    "country_code": "DE",
+    "signup_date": "2024-12-03",
+    "is_active": true
+  },
+  {
+    "customer_id": "e81acb3d-7095-4351-ab20-a840bb9aba3f",
+    "customer_no": 100038,
+    "full_name": "Kai Yilmaz",
+    "email": "kai.yilmaz.38@example.test",
+    "country_code": "US",
+    "signup_date": "2025-12-26",
+    "is_active": true
+  },
+  {
+    "customer_id": "4fcadf72-9aa1-476b-a2fa-d3b530153ff8",
+    "customer_no": 100039,
+    "full_name": "Jonas Weber",
+    "email": "jonas.weber.39@example.test",
+    "country_code": "FR",
+    "signup_date": "2024-02-23",
+    "is_active": true
+  },
+  {
+    "customer_id": "d8092de6-45d7-4422-ad91-05f28e6d317b",
+    "customer_no": 100040,
+    "full_name": "Elena Park",
+    "email": "elena.park.40@example.test",
+    "country_code": "IN",
+    "signup_date": "2025-03-21",
+    "is_active": false
+  }
+]

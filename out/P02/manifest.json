@@ -1,0 +1,381 @@
+{
+  "manifest_version": "1.0",
+  "pack_id": "P02_retail_orders_mixed_quality",
+  "config_id": "P02-retail-orders-mixed-quality",
+  "config_file": "generation_config.json",
+  "config_sha256": "e0c4de48755b04f7876d05ee7b0da37b55bef529ae7d70150233b5f53d309156",
+  "schema": {
+    "schema_id": "retail_orders",
+    "schema_version": "1.0.0",
+    "file": "01_schemas/relational_etl/retail_orders.canonical.json",
+    "sha256": "89a2ad9d27b85294a4d1d9682a32065dcd7c32273c7f34b79de1489d7bcda40c"
+  },
+  "seed": 20261125,
+  "profile": "mixed_quality",
+  "generator": {
+    "name": "synthforge",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-05T20:31:26Z",
+  "record_counts": {
+    "suppliers": 6,
+    "products": 20,
+    "customers": 40,
+    "loyalty_accounts": 27,
+    "orders": 80,
+    "order_items": 216
+  },
+  "applied_rules": [
+    {
+      "id": "A01",
+      "defect_id": "VALUE_OUTLIER",
+      "entity": "order_items",
+      "class": "anomaly",
+      "requested_rows": 4,
+      "applied_rows": 4,
+      "how": "weight 1"
+    },
+    {
+      "id": "D05",
+      "defect_id": "EXCESSIVE_LENGTH",
+      "entity": "products",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D06",
+      "defect_id": "OUT_OF_RANGE",
+      "entity": "products",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D01",
+      "defect_id": "NULL_VALUE",
+      "entity": "customers",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D02",
+      "defect_id": "INVALID_TYPE",
+      "entity": "customers",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D03",
+      "defect_id": "ILLEGAL_CHARACTERS",
+      "entity": "customers",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D04",
+      "defect_id": "DUPLICATE_RECORD",
+      "entity": "customers",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D07",
+      "defect_id": "BLANK_VALUE",
+      "entity": "loyalty_accounts",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D08",
+      "defect_id": "OUT_OF_RANGE",
+      "entity": "loyalty_accounts",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D09",
+      "defect_id": "BROKEN_FOREIGN_KEY",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 2,
+      "applied_rows": 2,
+      "how": "count"
+    },
+    {
+      "id": "D10",
+      "defect_id": "ORPHAN_RECORD",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 3,
+      "applied_rows": 3,
+      "how": "count 1 parent(s)"
+    },
+    {
+      "id": "D11",
+      "defect_id": "MALFORMED_DATE",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D12",
+      "defect_id": "INVALID_ENUM",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D13",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D14",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D15",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "orders",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D16",
+      "defect_id": "INVALID_TYPE",
+      "entity": "order_items",
+      "class": "bad",
+      "requested_rows": 2,
+      "applied_rows": 2,
+      "how": "record_positions"
+    },
+    {
+      "id": "D17",
+      "defect_id": "OUT_OF_RANGE",
+      "entity": "order_items",
+      "class": "bad",
+      "requested_rows": 4,
+      "applied_rows": 4,
+      "how": "percentage"
+    },
+    {
+      "id": "D18",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "order_items",
+      "class": "bad",
+      "requested_rows": 5,
+      "applied_rows": 5,
+      "how": "weight 2"
+    },
+    {
+      "id": "D19",
+      "defect_id": "DUPLICATE_KEY",
+      "entity": "order_items",
+      "class": "bad",
+      "requested_rows": 3,
+      "applied_rows": 3,
+      "how": "weight 1"
+    },
+    {
+      "id": "D20",
+      "defect_id": "BROKEN_FOREIGN_KEY",
+      "entity": "order_items",
+      "class": "bad",
+      "requested_rows": 3,
+      "applied_rows": 3,
+      "how": "weight 1"
+    }
+  ],
+  "expected_quality": {
+    "validity_rate": {
+      "suppliers": 1.0,
+      "products": 0.9,
+      "customers": 0.9,
+      "loyalty_accounts": 0.9259,
+      "orders": 0.875,
+      "order_items": 0.9213
+    },
+    "deliberate_findings": 39
+  },
+  "results": {
+    "status": "PASS",
+    "validity_rate": 0.91,
+    "findings": 39
+  },
+  "outputs": [
+    {
+      "file_id": "F001",
+      "path": "P02/data/csv/suppliers.csv",
+      "format": "csv",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 363,
+      "sha256": "256c4cdbd704fcca2f85b55879275fa61c1d093db8de943eff2776c6031d3ea1"
+    },
+    {
+      "file_id": "F002",
+      "path": "P02/data/csv/products.csv",
+      "format": "csv",
+      "entity": "products",
+      "records": 20,
+      "bytes": 1115,
+      "sha256": "a660be8c0da3f7e989022d16a4c8dd54c8dede99821a895dd2589039becb0566"
+    },
+    {
+      "file_id": "F003",
+      "path": "P02/data/csv/customers.csv",
+      "format": "csv",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 4150,
+      "sha256": "4066188d73f83dca26b52fb76f499bf2777e6d8d3e286dfa0b1925d516744481"
+    },
+    {
+      "file_id": "F004",
+      "path": "P02/data/csv/loyalty_accounts.csv",
+      "format": "csv",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 2005,
+      "sha256": "b35f1d6a2b7b22d3eb7fb25b337b8d0389f670438f8061ed5ec2d96eb6beb2a4"
+    },
+    {
+      "file_id": "F005",
+      "path": "P02/data/csv/orders.csv",
+      "format": "csv",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 8926,
+      "sha256": "c0aa5daee3bea4222796d7ba5e169f4279ade1ab797a3ec653b38f6086a1ebf8"
+    },
+    {
+      "file_id": "F006",
+      "path": "P02/data/csv/order_items.csv",
+      "format": "csv",
+      "entity": "order_items",
+      "records": 216,
+      "bytes": 13532,
+      "sha256": "77c1a54aba9dc3a0ac5c589ea56e70113ee8b40bc79ac545b474380ea971b685"
+    },
+    {
+      "file_id": "F007",
+      "path": "P02/data/json/suppliers.json",
+      "format": "json",
+      "entity": "suppliers",
+      "records": 6,
+      "bytes": 893,
+      "sha256": "99b96acca8b26273f5af24a50445c789cb950230b5b545d8620daf3bfd823f42"
+    },
+    {
+      "file_id": "F008",
+      "path": "P02/data/json/products.json",
+      "format": "json",
+      "entity": "products",
+      "records": 20,
+      "bytes": 3639,
+      "sha256": "cf83de8d446ac6e957c520e26ae732c9b5f75ff428af27de30f048a0a6ac9a15"
+    },
+    {
+      "file_id": "F009",
+      "path": "P02/data/json/customers.json",
+      "format": "json",
+      "entity": "customers",
+      "records": 40,
+      "bytes": 10040,
+      "sha256": "bece02dc0a9ef12bb9ecf6ea69a34fd92b202e08af076d38004ad3fcc15dff38"
+    },
+    {
+      "file_id": "F010",
+      "path": "P02/data/json/loyalty_accounts.json",
+      "format": "json",
+      "entity": "loyalty_accounts",
+      "records": 27,
+      "bytes": 4898,
+      "sha256": "2b761cb26626f91b9292bd71546daae4e8757f22ea6a86b8f391ae56827e1f29"
+    },
+    {
+      "file_id": "F011",
+      "path": "P02/data/json/orders.json",
+      "format": "json",
+      "entity": "orders",
+      "records": 80,
+      "bytes": 20917,
+      "sha256": "71fbc383f6b3a97e2077ef4d4142b3e087dfbe3b7fb7df68d23b48745151967c"
+    },
+    {
+      "file_id": "F012",
+      "path": "P02/data/json/order_items.json",
+      "format": "json",
+      "entity": "order_items",
+      "records": 216,
+      "bytes": 37662,
+      "sha256": "51795771a9602d26702672841314d03419001335b70b52e807451125eb512bed"
+    },
+    {
+      "file_id": "F013",
+      "path": "P02/data/xlsx/retail_orders.xlsx",
+      "format": "xlsx",
+      "entity": "all (one sheet per entity)",
+      "records": 389,
+      "bytes": 27417,
+      "sha256": "626e0543c43582186fc351b01315f2051c7ee71b569b9ae87936e0e387a3c653"
+    },
+    {
+      "file_id": "F014",
+      "path": "P02/anomaly_ledger.csv",
+      "format": "csv",
+      "entity": "ledger",
+      "records": 40,
+      "bytes": 7851,
+      "sha256": "7d4c918702ae0d88ba453bc8812ac998d524efd3820d01f8b949e11295693bba"
+    },
+    {
+      "file_id": "F015",
+      "path": "P02/quality_report.json",
+      "format": "json",
+      "entity": "report",
+      "records": null,
+      "bytes": 12000,
+      "sha256": "b588594b3f852de3ee98da45d1a7f8c6289812e153fc28dc126295291ef58b41"
+    },
+    {
+      "file_id": "F016",
+      "path": "P02/quality_report.md",
+      "format": "markdown",
+      "entity": "report",
+      "records": null,
+      "bytes": 4784,
+      "sha256": "7d12ee6b26340ae9bb99ff10c867e0c1a45bcf9abf8cb467072eed9be1edce16"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "manifest_version": "1.0",
+  "pack_id": "P05_event_registration_boundary",
+  "config_id": "P05-event-registration-boundary",
+  "config_file": "generation_config.json",
+  "config_sha256": "7b0412a4ad52636d6c08952c5504c1a4cd3a344f50f0638450f9b8002662b000",
+  "schema": {
+    "schema_id": "event_registration",
+    "schema_version": "1.0.0",
+    "file": "01_schemas/web_form/event_registration.canonical.json",
+    "sha256": "33739847f335f0c20ca9d04f3c04deec5df72fe6ceb3fe3aab05e36acc2398e8"
+  },
+  "seed": 20261210,
+  "profile": "boundary",
+  "generator": {
+    "name": "synthforge",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-05T20:31:27Z",
+  "record_counts": {
+    "registrations": 30
+  },
+  "applied_rules": [
+    {
+      "id": "BV01",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV02",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV03",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV04",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV05",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV06",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV07",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV08",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "BV09",
+      "defect_id": "BOUNDARY_VALUE",
+      "entity": "registrations",
+      "class": "boundary_valid",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "weight 1"
+    },
+    {
+      "id": "D01",
+      "defect_id": "EXCESSIVE_LENGTH",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D02",
+      "defect_id": "EXCESSIVE_LENGTH",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D03",
+      "defect_id": "OUT_OF_RANGE",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D04",
+      "defect_id": "OUT_OF_RANGE",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D05",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D06",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D07",
+      "defect_id": "INCONSISTENT_FIELD_COMBINATION",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D08",
+      "defect_id": "INVALID_ENUM",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    },
+    {
+      "id": "D09",
+      "defect_id": "BLANK_VALUE",
+      "entity": "registrations",
+      "class": "bad",
+      "requested_rows": 1,
+      "applied_rows": 1,
+      "how": "count"
+    }
+  ],
+  "expected_quality": {
+    "validity_rate": {
+      "registrations": 0.7
+    },
+    "deliberate_findings": 9
+  },
+  "results": {
+    "status": "PASS",
+    "validity_rate": 0.7,
+    "findings": 9
+  },
+  "outputs": [
+    {
+      "file_id": "F001",
+      "path": "P05/data/csv/registrations.csv",
+      "format": "csv",
+      "entity": "registrations",
+      "records": 30,
+      "bytes": 7911,
+      "sha256": "108226b53a62cd079d5fc87c6d66bed1e1f9b3a49318219aae4d24d879327150"
+    },
+    {
+      "file_id": "F002",
+      "path": "P05/data/json/registrations.json",
+      "format": "json",
+      "entity": "registrations",
+      "records": 30,
+      "bytes": 19034,
+      "sha256": "76956dd930e2d9d09c0786a32b469d65d45a9ff9c5995681fcc94506d796cbb1"
+    },
+    {
+      "file_id": "F003",
+      "path": "P05/data/xlsx/event_registration.xlsx",
+      "format": "xlsx",
+      "entity": "all (one sheet per entity)",
+      "records": 30,
+      "bytes": 9011,
+      "sha256": "4f024b72f067dec12ad8c6015c01a6ca5238c24fcaf0ee994fa6747b58f15965"
+    },
+    {
+      "file_id": "F004",
+      "path": "P05/anomaly_ledger.csv",
+      "format": "csv",
+      "entity": "ledger",
+      "records": 18,
+      "bytes": 4300,
+      "sha256": "ac1d57013d85b39d16162f7b913f1f93d39ab1cf9b220921d2b45faa5cd2c6db"
+    },
+    {
+      "file_id": "F005",
+      "path": "P05/quality_report.json",
+      "format": "json",
+      "entity": "report",
+      "records": null,
+      "bytes": 4709,
+      "sha256": "b99eba0bd67ec63ac6d4a1c62b092beb2967e3f8248b1c81862ea2561780b1ee"
+    },
+    {
+      "file_id": "F006",
+      "path": "P05/quality_report.md",
+      "format": "markdown",
+      "entity": "report",
+      "records": null,
+      "bytes": 2654,
+      "sha256": "93c67b8d3a247642eb474be6b17047ce2845d93b39a05a75c0190f37c2b8c9d5"
+    }
+  ]
+}

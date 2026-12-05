@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset entity="customers" records="40">
+  <record>
+    <customer_id>2e694c2b-0c9e-4739-9e9f-e30b7479af9c</customer_id>
+    <customer_no>100001</customer_no>
+    <full_name>Felix Varga</full_name>
+    <email>felix.varga.1@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2025-12-12</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>da4a7579-0e82-4736-a33a-ec589b4774c9</customer_id>
+    <customer_no>100002</customer_no>
+    <full_name>Sara Singh</full_name>
+    <email>sara.singh.2@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2026-03-21</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>147c39da-20fe-4264-9102-7eaafb86a834</customer_id>
+    <customer_no>100003</customer_no>
+    <full_name>Arjun Schmidt</full_name>
+    <email>arjun.schmidt.3@example.test</email>
+    <country_code>DE</country_code>
+    <signup_date>2026-09-04</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>25c3b383-a904-4cc8-9f3b-e109490e7c98</customer_id>
+    <customer_no>100004</customer_no>
+    <full_name>Yuki Fischer</full_name>
+    <email>yuki.fischer.4@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2025-10-28</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>989326fe-e5df-4b5f-9726-f4551f4092c7</customer_id>
+    <customer_no>100005</customer_no>
+    <full_name>Zoe Varga</full_name>
+    <email>zoe.varga.5@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2025-03-01</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>18bd2a97-fca0-409f-a87f-1fd82a0fa715</customer_id>
+    <customer_no>100006</customer_no>
+    <full_name>Theo Novak</full_name>
+    <email>theo.novak.6@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2026-04-08</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>eace832d-7fac-459f-908e-fbb581288584</customer_id>
+    <customer_no>100007</customer_no>
+    <full_name>Grace Singh</full_name>
+    <email>grace.singh.7@example.test</email>
+    <country_code>DE</country_code>
+    <signup_date>2025-06-13</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>0cc71f32-a1f5-4805-a96d-2a92001b1609</customer_id>
+    <customer_no>100008</customer_no>
+    <full_name>Mei Yilmaz</full_name>
+    <email>mei.yilmaz.8@example.test</email>
+    <country_code>IN</country_code>
+    <signup_date>2024-05-27</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>fe4ac619-27f7-49d1-8641-4b7be2ebe265</customer_id>
+    <customer_no>100009</customer_no>
+    <full_name>Victor Fischer</full_name>
+    <email>victor.fischer.9@example.test</email>
+    <country_code>SG</country_code>
+    <signup_date>2026-11-10</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>391f1511-a9f0-4dd2-b2ea-0da837352af4</customer_id>
+    <customer_no>100010</customer_no>
+    <full_name>Clara Weber</full_name>
+    <email>clara.weber.10@example.test</email>
+    <country_code>FR</country_code>
+    <signup_date>2025-06-19</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>550fb3c2-6db9-4010-86f9-892004ad14d2</customer_id>
+    <customer_no>100011</customer_no>
+    <full_name>Omar Walsh</full_name>
+    <email>omar.walsh.11@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2024-06-20</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>53c58d9b-24a6-4559-81b2-1398e644c157</customer_id>
+    <customer_no>100012</customer_no>
+    <full_name>Zara Walsh</full_name>
+    <email>zara.walsh.12@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2025-07-28</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>2261a592-75fe-43ab-8870-5e3c0f1caa66</customer_id>
+    <customer_no>100013</customer_no>
+    <full_name>Lina Rossi</full_name>
+    <email>lina.rossi.13@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2024-03-19</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>e56278d0-70a0-4ba4-9826-d47e7a5391a8</customer_id>
+    <customer_no>100014</customer_no>
+    <full_name>Lina Jensen</full_name>
+    <email>lina.jensen.14@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2026-01-28</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>5c7f4853-d8b8-499b-8251-9d65d160d93c</customer_id>
+    <customer_no>100015</customer_no>
+    <full_name>Yuki Young</full_name>
+    <email>yuki.young.15@example.test</email>
+    <country_code>FR</country_code>
+    <signup_date>2025-09-22</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>a444df4e-aa0b-4def-ae9e-03be49e016d9</customer_id>
+    <customer_no>100016</customer_no>
+    <full_name>Maya Wagner</full_name>
+    <email>maya.wagner.16@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2026-09-13</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>c56a094e-19a1-443f-96f3-7dacd46e05f7</customer_id>
+    <customer_no>100017</customer_no>
+    <full_name>Mei Laine</full_name>
+    <email>mei.laine.17@example.test</email>
+    <country_code>FR</country_code>
+    <signup_date>2024-12-28</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>f8208944-886d-43a3-88fa-a956257f5bd6</customer_id>
+    <customer_no>100018</customer_no>
+    <full_name>Luca Chen</full_name>
+    <email>luca.chen.18@example.test</email>
+    <country_code>IN</country_code>
+    <signup_date>2024-06-22</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>b67fd2bd-cda5-4244-b0a3-1e88447cfab5</customer_id>
+    <customer_no>100019</customer_no>
+    <full_name>Yara Khan</full_name>
+    <email>yara.khan.19@example.test</email>
+    <country_code>DE</country_code>
+    <signup_date>2025-08-31</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>4c227b03-67fa-4efa-b214-02a46ede1564</customer_id>
+    <customer_no>100020</customer_no>
+    <full_name>Maya Okafor</full_name>
+    <email>maya.okafor.20@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2025-10-22</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>73acacb1-1982-44ab-bd41-d5493203663c</customer_id>
+    <customer_no>100021</customer_no>
+    <full_name>Mei Yilmaz</full_name>
+    <email>mei.yilmaz.21@example.test</email>
+    <country_code>DE</country_code>
+    <signup_date>2024-08-20</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>aa7e0fd3-9007-4a78-ac27-530b5d6821ad</customer_id>
+    <customer_no>100022</customer_no>
+    <full_name>Hana Sato</full_name>
+    <email>hana.sato.22@example.test</email>
+    <country_code>AU</country_code>
+    <signup_date>2025-12-26</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>93ec5778-7255-4332-b5ba-830b56af9958</customer_id>
+    <customer_no>100023</customer_no>
+    <full_name>Ben Novak</full_name>
+    <email>ben.novak.23@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2025-07-10</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>09fdd5c8-7f01-40d3-9dc4-5c85937f4594</customer_id>
+    <customer_no>100024</customer_no>
+    <full_name>Noah Quinn</full_name>
+    <email>noah.quinn.24@example.test</email>
+    <country_code>DE</country_code>
+    <signup_date>2024-01-06</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>346b0634-85c1-42e9-8b97-219a00330b5e</customer_id>
+    <customer_no>100025</customer_no>
+    <full_name>Nora Rossi</full_name>
+    <email>nora.rossi.25@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2024-04-28</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>0c75ac5a-3c4f-4cb0-ae30-d4c8a90f60e6</customer_id>
+    <customer_no>100026</customer_no>
+    <full_name>Rafael Walsh</full_name>
+    <email>rafael.walsh.26@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2025-11-19</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>efe4dccb-9b05-4bf1-b5d3-2229f1aecda5</customer_id>
+    <customer_no>100027</customer_no>
+    <full_name>Priya Chen</full_name>
+    <email>priya.chen.27@example.test</email>
+    <country_code>SG</country_code>
+    <signup_date>2024-08-19</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>91606686-dfa2-420f-ab93-449201a98afb</customer_id>
+    <customer_no>100028</customer_no>
+    <full_name>Zara Lopez</full_name>
+    <email>zara.lopez.28@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2026-05-14</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>12f10cdc-8e66-49cf-b480-417c9a9c9866</customer_id>
+    <customer_no>100029</customer_no>
+    <full_name>Tariq Rivera</full_name>
+    <email>tariq.rivera.29@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2024-05-24</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>040b5810-9692-4638-903a-e58544847044</customer_id>
+    <customer_no>100030</customer_no>
+    <full_name>Elena Wagner</full_name>
+    <email>elena.wagner.30@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2025-11-17</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>92461004-7a0d-4e62-9faa-b5f91d7dd0db</customer_id>
+    <customer_no>100031</customer_no>
+    <full_name>Sofia Mehta</full_name>
+    <email>sofia.mehta.31@example.test</email>
+    <country_code>GB</country_code>
+    <signup_date>2025-01-12</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>aed36f45-ef6e-4f68-bf3f-eed57bea0ed8</customer_id>
+    <customer_no>100032</customer_no>
+    <full_name>Tariq Lopez</full_name>
+    <email>tariq.lopez.32@example.test</email>
+    <country_code>FR</country_code>
+    <signup_date>2025-03-07</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>71db744d-a89c-4f8d-89ab-5ac3740ca0f1</customer_id>
+    <customer_no>100033</customer_no>
+    <full_name>Zoe Lopez</full_name>
+    <email>zoe.lopez.33@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2024-02-04</signup_date>
+    <is_active>false</is_active>
+  </record>
+  <record>
+    <customer_id>011212dd-3016-49eb-a17e-e46fac521c3b</customer_id>
+    <customer_no>100034</customer_no>
+    <full_name>Aarav Garcia</full_name>
+    <email>aarav.garcia.34@example.test</email>
+    <country_code>IN</country_code>
+    <signup_date>2026-10-15</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>e2993b3b-8dde-434b-a805-fe69664d398e</customer_id>
+    <customer_no>100035</customer_no>
+    <full_name>Uma Walsh</full_name>
+    <email>uma.walsh.35@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2024-04-30</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>6e48fa8e-9297-4ded-b730-7cbaa31a01ee</customer_id>
+    <customer_no>100036</customer_no>
+    <full_name>Chen Patel</full_name>
+    <email>chen.patel.36@example.test</email>
+    <country_code>SG</country_code>
+    <signup_date>2025-04-02</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>1686e1a4-e3c7-414a-a1d6-7f5d46da3849</customer_id>
+    <customer_no>100037</customer_no>
+    <full_name>Omar Okafor</full_name>
+    <email>omar.okafor.37@example.test</email>
+    <country_code>DE</country_code>
+    <signup_date>2024-12-03</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>e81acb3d-7095-4351-ab20-a840bb9aba3f</customer_id>
+    <customer_no>100038</customer_no>
+    <full_name>Kai Yilmaz</full_name>
+    <email>kai.yilmaz.38@example.test</email>
+    <country_code>US</country_code>
+    <signup_date>2025-12-26</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>4fcadf72-9aa1-476b-a2fa-d3b530153ff8</customer_id>
+    <customer_no>100039</customer_no>
+    <full_name>Jonas Weber</full_name>
+    <email>jonas.weber.39@example.test</email>
+    <country_code>FR</country_code>
+    <signup_date>2024-02-23</signup_date>
+    <is_active>true</is_active>
+  </record>
+  <record>
+    <customer_id>d8092de6-45d7-4422-ad91-05f28e6d317b</customer_id>
+    <customer_no>100040</customer_no>
+    <full_name>Elena Park</full_name>
+    <email>elena.park.40@example.test</email>
+    <country_code>IN</country_code>
+    <signup_date>2025-03-21</signup_date>
+    <is_active>false</is_active>
+  </record>
+</dataset>

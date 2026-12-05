@@ -1,0 +1,18 @@
+ledger_id,pack_id,config_rule_id,case_class,defect_id,entity,record_ref,record_position,field,original_value,injected_value,expected_check,notes
+L0001,P04_appointments_api_negative,D12,bad,INVALID_TYPE,appointment_request,API-003,API-003,contact_email,user.3@example.test,user.3 at example.test,type,
+L0002,P04_appointments_api_negative,D09,bad,INCONSISTENT_FIELD_COMBINATION,appointment_request,API-005,API-005,end_time,2026-12-05T16:45:00Z,2026-12-04T18:47:22Z,rule:R01,end_time is after start_time.
+L0003,P04_appointments_api_negative,D08,bad,MALFORMED_DATE,appointment_request,API-006,API-006,start_time,2026-12-03T06:30:00Z,2026-11-24T08:15:00+0530,type,
+L0004,P04_appointments_api_negative,D03,bad,INVALID_TYPE,appointment_request,API-007,API-007,vehicle.model_year,2016,3.5,type,
+L0005,P04_appointments_api_negative,D02,bad,NULL_VALUE,appointment_request,API-008,API-008,vehicle.make,Front Call,<null>,required,
+L0006,P04_appointments_api_negative,D07,bad,EXCESSIVE_LENGTH,appointment_request,API-009,API-009,notes,To a arriving quiet seat desk a late needed.,To a arriving quiet seat desk a late needed. To a arriving quiet seat desk a late needed. To a arriving quiet seat desk a late needed. To a arriving quiet seat desk a late needed. To a arriving quiet seat desk a late needed. To a arriving quiet seat desk a late needed. To a arriving quiet seat desk a,length,"301 characters, max_length 300"
+L0007,P04_appointments_api_negative,D11,bad,OUT_OF_RANGE,appointment_request,API-012,API-012,add_ons,"[""INTERIOR_CLEAN"", ""WIPER_REPLACE""]","[""WASH"", ""INTERIOR_CLEAN"", ""WIPER_REPLACE"", ""AIR_FILTER"", ""WASH""]",array_size,5 items
+L0008,P04_appointments_api_negative,D05,bad,INVALID_ENUM,appointment_request,API-014,API-014,service_code,FULL_SERVICE,TIRE_ROTATION,enum,
+L0009,P04_appointments_api_negative,D01,bad,MISSING_FIELD,appointment_request,API-015,API-015,customer_ref,CUS-618612,<absent>,required,key removed (visible in JSON and XML; an empty cell in CSV)
+L0010,P04_appointments_api_negative,D10,bad,INCONSISTENT_FIELD_COMBINATION,appointment_request,API-016,API-016,end_time,2026-12-02T18:45:00Z,2026-12-02T22:15:00Z,rule:R02,An appointment lasts at most 240 minutes.
+L0011,P04_appointments_api_negative,D04,bad,OUT_OF_RANGE,appointment_request,API-017,API-017,vehicle.model_year,1995,1986,range,
+L0012,P04_appointments_api_negative,D06,bad,ILLEGAL_CHARACTERS,appointment_request,API-018,API-018,vehicle.plate,L6H4RS,L6-#RS,pattern,
+L0013,P04_appointments_api_negative,B02,bad,OUT_OF_RANGE,appointment_request,BATCH-01#1,BATCH-01#1,vehicle.model_year,2014,2028,range,
+L0014,P04_appointments_api_negative,B01,bad,INVALID_ENUM,appointment_request,BATCH-01#3,BATCH-01#3,service_code,BRAKE_CHECK,WASH_ONLY,enum,
+L0015,P04_appointments_api_negative,B03,bad,INCONSISTENT_FIELD_COMBINATION,appointment_request,BATCH-01#5,BATCH-01#5,end_time,2026-12-04T05:30:00Z,2026-12-01T23:43:36Z,rule:R01,end_time is after start_time.
+L0016,P04_appointments_api_negative,R02,bad,INVALID_ENUM,appointment_created,RSP-002,RSP-002,status,CONFIRMED,PENDING,enum,
+L0017,P04_appointments_api_negative,R01,bad,MISSING_FIELD,appointment_created,RSP-004,RSP-004,appointment_id,839ba454-cd43-4f86-8431-9522d1515fbf,<absent>,required,key removed (visible in JSON and XML; an empty cell in CSV)

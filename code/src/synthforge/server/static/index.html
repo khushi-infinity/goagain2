@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SynthForge · Upload and generate</title>
+<style>
+  :root { --bg:#f6f7fb; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e3e6ef; --accent:#4f46e5; --ok:#15803d; --bad:#b91c1c; --warn:#b45309; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:820px; margin:40px auto; padding:0 20px; }
+  h1 { font-size:24px; margin:0 0 4px; } .sub { color:var(--muted); margin:0 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:16px; }
+  .drop { border:2px dashed var(--line); border-radius:10px; padding:28px; text-align:center; cursor:pointer; transition:.15s; }
+  .drop.over, .drop:hover { border-color:var(--accent); background:#f4f3ff; }
+  .drop b { color:var(--accent); } .drop { padding:16px; }
+  .slot { margin-bottom:18px; } .slot-h { margin-bottom:6px; } .req { font-size:12px; color:var(--bad); } .opt { font-size:12px; color:var(--muted); }
+  ul.files li button { background:none; color:var(--muted); padding:0 6px; }
+  ul.files { list-style:none; padding:0; margin:14px 0 0; } ul.files li { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--line); }
+  .tag { font-size:12px; padding:2px 8px; border-radius:99px; background:#eef0f6; color:var(--muted); }
+  .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:16px; }
+  button { font:inherit; border:0; border-radius:8px; padding:10px 18px; cursor:pointer; background:var(--accent); color:#fff; }
+  button.ghost { background:#eef0f6; color:var(--ink); } button:disabled { opacity:.5; cursor:default; }
+  label.fmt { font-size:14px; color:var(--muted); }
+  .status { font-weight:700; } .PASS { color:var(--ok); } .FAIL, .error { color:var(--bad); }
+  ol.steps { padding-left:20px; margin:8px 0; } ol.steps li { margin:4px 0; }
+  .notes li { color:var(--warn); } .small { font-size:13px; color:var(--muted); }
+  code { background:#eef0f6; padding:1px 5px; border-radius:4px; font-size:13px; }
+  details summary { cursor:pointer; color:var(--muted); margin-top:8px; }
+  .spin { display:inline-block; width:14px; height:14px; border:2px solid #fff; border-right-color:transparent; border-radius:50%; animation:r .7s linear infinite; vertical-align:-2px; margin-right:6px; }
+  @keyframes r { to { transform:rotate(360deg); } }
+</style>
+</head>
+<body>
+<main>
+  <h1>SynthForge</h1>
+  <p class="sub">Upload a generation configuration and its schema files. SynthForge generates valid data, adds the defects the configuration and profile ask for, checks every one of them, and gives you everything as one zip.</p>
+
+  <div class="card">
+    <div class="slot">
+      <div class="slot-h"><b>1. Generation config</b> <span class="req">required</span></div>
+      <div class="drop" data-slot="config" tabindex="0" role="button" aria-label="Choose the generation config">
+        <b>Choose file</b> or drop it here <div class="small">generation_config.json</div>
+      </div>
+      <ul class="files" data-list="config"></ul>
+    </div>
+    <div class="slot">
+      <div class="slot-h"><b>2. Schema files</b> <span class="req">required, one or more</span></div>
+      <div class="drop" data-slot="schemas" tabindex="0" role="button" aria-label="Choose the schema files">
+        <b>Choose files</b> or drop them here <div class="small">SQL, JSON Schema, OpenAPI, CSV data dictionary or canonical JSON. The file named in the config's <code>schema.path</code> is the main schema; add any other schema the config names (for example a drift target).</div>
+      </div>
+      <ul class="files" data-list="schemas"></ul>
+    </div>
+    <div class="slot">
+      <div class="slot-h"><b>3. Profile</b> <span class="opt">optional</span></div>
+      <div class="drop" data-slot="profile" tabindex="0" role="button" aria-label="Choose a profile">
+        <b>Choose file</b> or drop it here <div class="small">A profile JSON. Without one, the built-in profile the config names is used.</div>
+      </div>
+      <ul class="files" data-list="profile"></ul>
+    </div>
+    <input type="file" id="pick" hidden>
+    <div class="row">
+      <label class="fmt">Output formats:
+        <select id="formats">
+          <option value="">as in the configuration</option>
+          <option value="all">all (CSV, JSON, JSON Lines, XML, Excel, Parquet, SQL)</option>
+          <option value="csv,json">CSV and JSON</option>
+          <option value="csv">CSV only</option>
+        </select>
+      </label>
+      <span style="flex:1"></span>
+      <span class="small" id="need"></span>
+      <button class="ghost" id="clear" disabled>Clear</button>
+      <button id="go" disabled>Generate</button>
+    </div>
+  </div>
+
+  <div class="card" id="result" hidden></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const slots = { config: [], schemas: [], profile: [] };
+const multi = { config: false, schemas: true, profile: false };
+const accept = { config: '.json', schemas: '.json,.sql,.ddl,.yaml,.yml,.csv,.txt', profile: '.json' };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const kib = (n) => n < 1024 ? n + ' B' : n < 1048576 ? (n / 1024).toFixed(1) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+let picking = null;
+
+function show() {
+  for (const k in slots) {
+    document.querySelector(`[data-list="${k}"]`).innerHTML = slots[k].map((f, i) =>
+      `<li><span>${esc(f.name)} <span class="small">${kib(f.size)}</span></span><button data-del="${k}:${i}" aria-label="Remove ${esc(f.name)}">✕</button></li>`).join('');
+  }
+  const ready = slots.config.length === 1 && slots.schemas.length > 0;
+  $('go').disabled = !ready;
+  $('clear').disabled = !(slots.config.length || slots.schemas.length || slots.profile.length);
+  $('need').textContent = ready ? '' : !slots.config.length ? 'Add the generation config' : 'Add at least one schema file';
+}
+function add(slot, list) {
+  for (const f of list) {
+    if (!multi[slot]) slots[slot] = [];
+    slots[slot] = slots[slot].filter((x) => x.name !== f.name); slots[slot].push(f);
+  }
+  show();
+}
+document.querySelectorAll('.drop').forEach((d) => {
+  const slot = d.dataset.slot;
+  const open = () => { picking = slot; $('pick').multiple = multi[slot]; $('pick').accept = accept[slot]; $('pick').click(); };
+  d.onclick = open;
+  d.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') open(); };
+  ['dragenter', 'dragover'].forEach((t) => d.addEventListener(t, (e) => { e.preventDefault(); d.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach((t) => d.addEventListener(t, (e) => { e.preventDefault(); d.classList.remove('over'); }));
+  d.addEventListener('drop', (e) => add(slot, e.dataTransfer.files));
+});
+$('pick').onchange = (e) => { add(picking, e.target.files); e.target.value = ''; };
+document.addEventListener('click', (e) => {
+  const del = e.target.closest('[data-del]'); if (!del) return;
+  const [k, i] = del.dataset.del.split(':'); slots[k].splice(+i, 1); show();
+});
+$('clear').onclick = () => { for (const k in slots) slots[k] = []; show(); $('result').hidden = true; };
+show();
+
+$('go').onclick = async () => {
+  const body = new FormData();
+  body.append('config', slots.config[0], slots.config[0].name);
+  slots.schemas.forEach((f) => body.append('schemas', f, f.name));
+  if (slots.profile.length) body.append('profile', slots.profile[0], slots.profile[0].name);
+  body.append('formats', $('formats').value);
+  $('go').disabled = true; $('go').innerHTML = '<span class="spin"></span>Generating…';
+  const out = $('result'); out.hidden = false; out.innerHTML = '<p class="small">Generating and checking the data…</p>';
+  try {
+    const res = await fetch('/api/v1/runs', { method: 'POST', body });
+    const data = await res.json().catch(() => ({ message: 'The server answered with something that is not JSON.' }));
+    if (!res.ok) throw new Error(data.message || ('HTTP ' + res.status));
+    out.innerHTML = `
+      <div class="row" style="margin:0;justify-content:space-between">
+        <div>Result: <span class="status ${esc(data.status)}">${esc(data.status)}</span> <span class="small">in ${data.seconds}s · ${data.files.length} files</span></div>
+        <a href="${esc(data.download)}"><button>Download zip</button></a>
+      </div>
+      <ol class="steps">${data.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+      ${data.notes.length ? `<p class="small" style="margin-bottom:0">Notes</p><ul class="notes">${data.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+      <details><summary>Files in the zip</summary><ul class="files">${data.files.map((f) => `<li><span>output/${esc(f.path)}</span><span class="small">${kib(f.bytes)}</span></li>`).join('')}</ul></details>`;
+  } catch (e) {
+    out.innerHTML = `<p class="error"><b>Could not generate.</b> ${esc(e.message)}</p>`;
+  } finally {
+    $('go').textContent = 'Generate'; show();
+  }
+};
+</script>
+</body>
+</html>

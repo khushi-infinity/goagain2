@@ -1,0 +1,69 @@
+{
+  "status": 207,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "results": [
+      {
+        "index": 0,
+        "status": 201,
+        "appointment_id": "3314ff04-47b4-4a58-aab9-88f51c6afe06"
+      },
+      {
+        "index": 1,
+        "status": 422,
+        "errors": [
+          {
+            "path": "vehicle.model_year",
+            "check": "range",
+            "message": "2028 is above the max 2027"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "status": 201,
+        "appointment_id": "f9f0be74-edea-4f79-867c-5c24f641218f"
+      },
+      {
+        "index": 3,
+        "status": 422,
+        "errors": [
+          {
+            "path": "service_code",
+            "check": "enum",
+            "message": "'WASH_ONLY' is not one of ['OIL_CHANGE', 'TYRE_ROTATION', 'BRAKE_CHECK', 'FULL_SERVICE', 'EV_BATTERY_CHECK']"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "status": 201,
+        "appointment_id": "61d0b5c7-6303-46f0-bc6d-ee9c652345ee"
+      },
+      {
+        "index": 5,
+        "status": 422,
+        "errors": [
+          {
+            "path": "end_time",
+            "check": "rule",
+            "rule_id": "R01",
+            "message": "end_time is after start_time."
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "status": 201,
+        "appointment_id": "8d0d52cb-dc09-46cb-aebc-340724ee7a57"
+      },
+      {
+        "index": 7,
+        "status": 201,
+        "appointment_id": "f4464545-6600-4d34-a80c-661ed3bd7283"
+      }
+    ]
+  }
+}

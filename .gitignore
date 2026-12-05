@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+dist/
+build/
+target/
+.DS_Store
+docs/Data and FAQs/UC08_SynthForge_Sample_Data/
+docs/Data and FAQs/SynthForge_Sample_Data/

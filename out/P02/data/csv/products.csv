@@ -1,0 +1,21 @@
+sku,product_name,category,unit_price,supplier_id,is_discontinued
+JYC-3968,Rugged Lantern,TOOLS,70.39,SUP-003,false
+YMP-3802,Classic Rake,TOOLS,15.75,SUP-004,false
+JMV-0380,Vintage Kettle,TOOLS,48.15,SUP-005,false
+KAM-0269,Vintage Lantern Vintage Lantern Vintage Lantern Vintage Lantern Vintage Lan,HOME,58.08,SUP-006,false
+VGP-3601,Rugged Lantern,HOME,90.45,SUP-005,true
+VTL-2757,Deluxe Tent,GARDEN,40.47,SUP-004,true
+QKE-8964,Lightweight Bucket,HOME,10.38,SUP-004,false
+QOL-6174,Heavy-Duty Shelf,TOOLS,1134.47,SUP-001,false
+ECC-8485,Modular Bench,KIDS,49.47,SUP-003,false
+XWQ-8390,Folding Lamp,HOME,37.79,SUP-003,false
+MMX-6226,Deluxe Hammock,OUTDOOR,87.28,,false
+JRA-0255,Portable Blanket,GARDEN,28.49,SUP-001,false
+LQN-9293,Portable Umbrella,HOME,84.48,SUP-005,false
+TBN-6470,Portable Stool,KIDS,85.87,SUP-006,false
+XWY-3981,Heavy-Duty Rake,TOOLS,73.07,SUP-002,false
+ELA-0826,Classic Lantern,HOME,19.17,SUP-004,true
+FPZ-4468,Folding Drill,TOOLS,10.39,,true
+ZBE-5865,Compact Watering Can,TOOLS,60.61,SUP-006,false
+IBT-8215,Heavy-Duty Hammock,OUTDOOR,10.44,SUP-006,false
+ALW-4745,Folding Bucket,TOOLS,64.44,,false

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset entity="products" records="20">
+  <record>
+    <sku>JYC-3968</sku>
+    <product_name>Rugged Lantern</product_name>
+    <category>TOOLS</category>
+    <unit_price>70.39</unit_price>
+    <supplier_id>SUP-003</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>YMP-3802</sku>
+    <product_name>Classic Rake</product_name>
+    <category>TOOLS</category>
+    <unit_price>15.75</unit_price>
+    <supplier_id>SUP-004</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>JMV-0380</sku>
+    <product_name>Vintage Kettle</product_name>
+    <category>TOOLS</category>
+    <unit_price>48.15</unit_price>
+    <supplier_id>SUP-005</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>KAM-0269</sku>
+    <product_name>Vintage Lantern</product_name>
+    <category>HOME</category>
+    <unit_price>58.08</unit_price>
+    <supplier_id>SUP-006</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>VGP-3601</sku>
+    <product_name>Rugged Lantern</product_name>
+    <category>HOME</category>
+    <unit_price>90.45</unit_price>
+    <supplier_id>SUP-005</supplier_id>
+    <is_discontinued>true</is_discontinued>
+  </record>
+  <record>
+    <sku>VTL-2757</sku>
+    <product_name>Deluxe Tent</product_name>
+    <category>GARDEN</category>
+    <unit_price>40.47</unit_price>
+    <supplier_id>SUP-004</supplier_id>
+    <is_discontinued>true</is_discontinued>
+  </record>
+  <record>
+    <sku>QKE-8964</sku>
+    <product_name>Lightweight Bucket</product_name>
+    <category>HOME</category>
+    <unit_price>10.38</unit_price>
+    <supplier_id>SUP-004</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>QOL-6174</sku>
+    <product_name>Heavy-Duty Shelf</product_name>
+    <category>TOOLS</category>
+    <unit_price>80.14</unit_price>
+    <supplier_id>SUP-001</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>ECC-8485</sku>
+    <product_name>Modular Bench</product_name>
+    <category>KIDS</category>
+    <unit_price>49.47</unit_price>
+    <supplier_id>SUP-003</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>XWQ-8390</sku>
+    <product_name>Folding Lamp</product_name>
+    <category>HOME</category>
+    <unit_price>37.79</unit_price>
+    <supplier_id>SUP-003</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>MMX-6226</sku>
+    <product_name>Deluxe Hammock</product_name>
+    <category>OUTDOOR</category>
+    <unit_price>87.28</unit_price>
+    <supplier_id nil="true"/>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>JRA-0255</sku>
+    <product_name>Portable Blanket</product_name>
+    <category>GARDEN</category>
+    <unit_price>28.49</unit_price>
+    <supplier_id>SUP-001</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>LQN-9293</sku>
+    <product_name>Portable Umbrella</product_name>
+    <category>HOME</category>
+    <unit_price>84.48</unit_price>
+    <supplier_id>SUP-005</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>TBN-6470</sku>
+    <product_name>Portable Stool</product_name>
+    <category>KIDS</category>
+    <unit_price>85.87</unit_price>
+    <supplier_id>SUP-006</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>XWY-3981</sku>
+    <product_name>Heavy-Duty Rake</product_name>
+    <category>TOOLS</category>
+    <unit_price>73.07</unit_price>
+    <supplier_id>SUP-002</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>ELA-0826</sku>
+    <product_name>Classic Lantern</product_name>
+    <category>HOME</category>
+    <unit_price>19.17</unit_price>
+    <supplier_id>SUP-004</supplier_id>
+    <is_discontinued>true</is_discontinued>
+  </record>
+  <record>
+    <sku>FPZ-4468</sku>
+    <product_name>Folding Drill</product_name>
+    <category>TOOLS</category>
+    <unit_price>10.39</unit_price>
+    <supplier_id nil="true"/>
+    <is_discontinued>true</is_discontinued>
+  </record>
+  <record>
+    <sku>ZBE-5865</sku>
+    <product_name>Compact Watering Can</product_name>
+    <category>TOOLS</category>
+    <unit_price>60.61</unit_price>
+    <supplier_id>SUP-006</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>IBT-8215</sku>
+    <product_name>Heavy-Duty Hammock</product_name>
+    <category>OUTDOOR</category>
+    <unit_price>10.44</unit_price>
+    <supplier_id>SUP-006</supplier_id>
+    <is_discontinued>false</is_discontinued>
+  </record>
+  <record>
+    <sku>ALW-4745</sku>
+    <product_name>Folding Bucket</product_name>
+    <category>TOOLS</category>
+    <unit_price>64.44</unit_price>
+    <supplier_id nil="true"/>
+    <is_discontinued>false</is_discontinued>
+  </record>
+</dataset>
